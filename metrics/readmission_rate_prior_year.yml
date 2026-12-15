@@ -1,0 +1,7 @@
+unique_name: readmission_rate_prior_year
+object_type: metric_calc
+label: 30-Day Readmission Rate Prior Year
+description: 30-Day Readmission Rate in the same period one year earlier.
+expression: (ParallelPeriod([Date].[Calendar].[Year], 1, [Date].[Calendar].CurrentMember), [Measures].[readmission_rate])
+format: 0.0%
+folder: Time Intelligence

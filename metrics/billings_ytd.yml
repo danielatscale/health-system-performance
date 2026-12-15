@@ -1,0 +1,7 @@
+unique_name: billings_ytd
+object_type: metric_calc
+label: Billings Year to Date
+description: Billings from the start of the calendar year to the current period.
+expression: Aggregate(PeriodsToDate([Date].[Calendar].[Year], [Date].[Calendar].CurrentMember), [Measures].[billings])
+format: $#,##0.00
+folder: Time Intelligence

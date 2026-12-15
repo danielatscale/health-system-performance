@@ -1,0 +1,14 @@
+unique_name: outstanding_balance
+object_type: metric
+label: Outstanding Balance
+description: 'Accounts receivable: charges less payments, contractual adjustments and write-offs. Semi-additive: last month-end snapshot in the period, summed over facility, department and payer.'
+calculation_method: sum
+dataset: fact_ar_snapshot_monthly
+column: ending_ar_balance_amount
+format: $#,##0.00
+unrelated_dimensions_handling: empty
+folder: Accounts Receivable
+semi_additive:
+  position: last
+  relationships:
+  - fact_ar_snapshot_monthly_snapshot_date_key

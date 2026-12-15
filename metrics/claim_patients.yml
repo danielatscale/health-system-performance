@@ -1,0 +1,9 @@
+unique_name: claim_patients
+object_type: metric
+label: Claim Patients
+calculation_method: count distinct
+dataset: fact_claim
+column: patient_key
+format: '#,##0'
+unrelated_dimensions_handling: empty
+folder: Claims

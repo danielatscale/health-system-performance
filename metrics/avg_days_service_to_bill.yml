@@ -1,0 +1,10 @@
+unique_name: avg_days_service_to_bill
+object_type: metric
+label: Average Days Service to Bill
+description: Average days from service to bill, per claim. Averaged, never summed.
+calculation_method: average
+dataset: fact_claim
+column: days_service_to_bill
+format: '#,##0.0'
+unrelated_dimensions_handling: empty
+folder: Claims

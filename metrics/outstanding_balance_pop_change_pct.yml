@@ -1,0 +1,8 @@
+unique_name: outstanding_balance_pop_change_pct
+object_type: metric_calc
+label: Outstanding Balance Period over Period Change %
+description: Relative change of Outstanding Balance against the prior period.
+expression: IIF([Measures].[outstanding_balance_prior_period] = 0 OR IsEmpty([Measures].[outstanding_balance_prior_period]), NULL, ([Measures].[outstanding_balance] - [Measures].[outstanding_balance_prior_period])
+  / [Measures].[outstanding_balance_prior_period])
+format: 0.0%
+folder: Time Intelligence

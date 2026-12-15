@@ -1,0 +1,7 @@
+unique_name: encounters_yoy_change
+object_type: metric_calc
+label: Encounters Year over Year Change
+description: Encounters minus the same period one year earlier.
+expression: '[Measures].[encounters] - [Measures].[encounters_prior_year]'
+format: '#,##0'
+folder: Time Intelligence

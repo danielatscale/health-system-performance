@@ -1,0 +1,10 @@
+unique_name: claim_charge_amount
+object_type: metric
+label: Claim Charges
+description: Gross charges of claims, by service date.
+calculation_method: sum
+dataset: fact_claim
+column: charge_amount
+format: $#,##0.00
+unrelated_dimensions_handling: empty
+folder: Claims

@@ -1,0 +1,7 @@
+unique_name: collection_ratio
+object_type: metric_calc
+label: Collection Ratio
+description: Payments / charges in the same period.
+expression: '[Measures].[payments] / [Measures].[charges]'
+format: 0.0%
+folder: Revenue Cycle

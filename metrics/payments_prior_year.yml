@@ -1,0 +1,7 @@
+unique_name: payments_prior_year
+object_type: metric_calc
+label: Payments Prior Year
+description: Payments in the same period one year earlier.
+expression: (ParallelPeriod([Date].[Calendar].[Year], 1, [Date].[Calendar].CurrentMember), [Measures].[payments])
+format: $#,##0.00
+folder: Time Intelligence

@@ -1,0 +1,6 @@
+unique_name: health_system_performance_live_demo_dec_15_catalog
+object_type: catalog
+label: health_system_performance_live_demo_dec_15
+version: '1.10'
+aggressive_agg_promotion: false
+build_speculative_aggs: false

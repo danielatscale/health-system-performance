@@ -1,0 +1,8 @@
+unique_name: outstanding_balance_yoy_change_pct
+object_type: metric_calc
+label: Outstanding Balance Year over Year Change %
+description: Relative change of Outstanding Balance against the same period one year earlier.
+expression: IIF([Measures].[outstanding_balance_prior_year] = 0 OR IsEmpty([Measures].[outstanding_balance_prior_year]), NULL, ([Measures].[outstanding_balance] - [Measures].[outstanding_balance_prior_year])
+  / [Measures].[outstanding_balance_prior_year])
+format: 0.0%
+folder: Time Intelligence

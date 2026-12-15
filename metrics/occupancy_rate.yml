@@ -1,0 +1,7 @@
+unique_name: occupancy_rate
+object_type: metric_calc
+label: Occupancy Rate
+description: 'Occupied bed days / staffed bed days: SUM(occupied_beds) / SUM(staffed_beds). Sum first, then divide. Can pass 100% on surge days.'
+expression: '[Measures].[occupied_bed_days] / [Measures].[staffed_bed_days]'
+format: 0.0%
+folder: Bed Capacity

@@ -1,0 +1,24 @@
+tables:
+- name: dim_provider
+  schema: HEALTH_SYSTEM_PERFORMANCE
+  row_count: 533
+  declared_primary_key: [provider_key]
+  columns:
+  - name: provider_key
+    type: INTEGER
+    distinct_count: 533
+  - name: npi
+    type: BIGINT
+  - name: provider_name
+    type: VARCHAR
+  - name: provider_type
+    type: VARCHAR
+  - name: specialty
+    type: VARCHAR
+    distinct_count: 13
+  - name: primary_facility_name
+    type: VARCHAR
+  - name: primary_department_name
+    type: VARCHAR
+  - name: hire_date
+    type: DATE

@@ -1,0 +1,8 @@
+unique_name: readmission_rate_pop_change_pct
+object_type: metric_calc
+label: 30-Day Readmission Rate Period over Period Change %
+description: Relative change of 30-Day Readmission Rate against the prior period.
+expression: IIF([Measures].[readmission_rate_prior_period] = 0 OR IsEmpty([Measures].[readmission_rate_prior_period]), NULL, ([Measures].[readmission_rate] - [Measures].[readmission_rate_prior_period])
+  / [Measures].[readmission_rate_prior_period])
+format: 0.0%
+folder: Time Intelligence

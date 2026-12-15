@@ -1,0 +1,44 @@
+unique_name: fact_encounter_discharge
+object_type: dataset
+label: Inpatient Discharges
+description: 'The encounter table seen by discharge date: inpatient discharges, 30-day readmissions and length of stay. Default date: discharge date.'
+connection_id: Connection - HEALTH_SYSTEM_PERFORMANCE
+table: fact_encounter
+columns:
+- name: encounter_id
+  data_type: long
+- name: patient_key
+  data_type: int
+- name: facility_key
+  data_type: int
+- name: department_key
+  data_type: int
+- name: attending_provider_key
+  data_type: int
+- name: primary_diagnosis_key
+  data_type: int
+- name: payer_key
+  data_type: int
+- name: admit_date_key
+  data_type: int
+- name: discharge_date_key
+  data_type: int
+- name: encounter_class
+  data_type: string
+- name: arrival_type
+  data_type: string
+- name: discharge_disposition
+  data_type: string
+- name: appointment_id
+  data_type: long
+- name: length_of_stay_days
+  data_type: int
+- name: inpatient_discharge_flag
+  data_type: int
+- name: readmitted_within_30d_flag
+  data_type: int
+- name: is_readmission_flag
+  data_type: int
+- name: inpatient_los_days
+  data_type: int
+  sql: CASE WHEN inpatient_discharge_flag = 1 THEN length_of_stay_days ELSE 0 END

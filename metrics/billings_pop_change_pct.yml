@@ -1,0 +1,7 @@
+unique_name: billings_pop_change_pct
+object_type: metric_calc
+label: Billings Period over Period Change %
+description: Relative change of Billings against the prior period.
+expression: IIF([Measures].[billings_prior_period] = 0 OR IsEmpty([Measures].[billings_prior_period]), NULL, ([Measures].[billings] - [Measures].[billings_prior_period]) / [Measures].[billings_prior_period])
+format: 0.0%
+folder: Time Intelligence

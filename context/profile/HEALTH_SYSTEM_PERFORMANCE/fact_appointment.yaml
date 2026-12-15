@@ -1,0 +1,41 @@
+tables:
+- name: fact_appointment
+  schema: HEALTH_SYSTEM_PERFORMANCE
+  row_count: 316000
+  declared_primary_key: [appointment_id]
+  columns:
+  - name: appointment_id
+    type: BIGINT
+  - name: patient_key
+    type: INTEGER
+  - name: provider_key
+    type: INTEGER
+  - name: department_key
+    type: INTEGER
+    distinct_count: 10
+  - name: facility_key
+    type: INTEGER
+  - name: scheduled_date_key
+    type: INTEGER
+    distinct_count: 990
+  - name: booked_date_key
+    type: INTEGER
+  - name: cancelled_date_key
+    type: INTEGER
+  - name: appointment_status
+    type: VARCHAR
+    distinct_count: 4
+  - name: cancellation_reason
+    type: VARCHAR
+    distinct_count: 7
+  - name: visit_type
+    type: VARCHAR
+    distinct_count: 5
+  - name: lead_time_days
+    type: INTEGER
+  - name: cancelled_flag
+    type: INTEGER
+  - name: no_show_flag
+    type: INTEGER
+  - name: completed_flag
+    type: INTEGER

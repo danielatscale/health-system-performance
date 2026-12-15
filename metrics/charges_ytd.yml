@@ -1,0 +1,7 @@
+unique_name: charges_ytd
+object_type: metric_calc
+label: Charges Year to Date
+description: Charges from the start of the calendar year to the current period.
+expression: Aggregate(PeriodsToDate([Date].[Calendar].[Year], [Date].[Calendar].CurrentMember), [Measures].[charges])
+format: $#,##0.00
+folder: Time Intelligence

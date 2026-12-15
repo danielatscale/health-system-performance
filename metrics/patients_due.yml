@@ -1,0 +1,10 @@
+unique_name: patients_due
+object_type: metric
+label: Patients Due
+description: Distinct patients with a care gap.
+calculation_method: count distinct
+dataset: fact_care_gap
+column: patient_key
+format: '#,##0'
+unrelated_dimensions_handling: empty
+folder: Care Gaps

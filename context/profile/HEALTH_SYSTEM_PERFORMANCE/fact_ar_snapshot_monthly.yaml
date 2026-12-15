@@ -1,0 +1,28 @@
+tables:
+- name: fact_ar_snapshot_monthly
+  schema: HEALTH_SYSTEM_PERFORMANCE
+  row_count: 23441
+  declared_primary_key: [snapshot_date_key, facility_key, department_key, payer_key]
+  columns:
+  - name: snapshot_date_key
+    type: INTEGER
+    distinct_count: 35
+  - name: facility_key
+    type: INTEGER
+    distinct_count: 5
+  - name: department_key
+    type: INTEGER
+  - name: payer_key
+    type: INTEGER
+  - name: ending_ar_balance_amount
+    type: NUMERIC
+  - name: ar_0_30_days_amount
+    type: NUMERIC
+  - name: ar_31_60_days_amount
+    type: NUMERIC
+  - name: ar_61_90_days_amount
+    type: NUMERIC
+  - name: ar_over_90_days_amount
+    type: NUMERIC
+  - name: open_claim_count
+    type: INTEGER

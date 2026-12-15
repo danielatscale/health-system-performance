@@ -1,0 +1,10 @@
+unique_name: available_bed_days
+object_type: metric
+label: Available Bed Days
+description: Sum of available beds over unit-days.
+calculation_method: sum
+dataset: fact_bed_census_daily
+column: available_beds
+format: '#,##0'
+unrelated_dimensions_handling: empty
+folder: Bed Capacity

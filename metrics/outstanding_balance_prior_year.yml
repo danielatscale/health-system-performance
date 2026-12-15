@@ -1,0 +1,7 @@
+unique_name: outstanding_balance_prior_year
+object_type: metric_calc
+label: Outstanding Balance Prior Year
+description: Outstanding Balance in the same period one year earlier.
+expression: (ParallelPeriod([Date].[Calendar].[Year], 1, [Date].[Calendar].CurrentMember), [Measures].[outstanding_balance])
+format: $#,##0.00
+folder: Time Intelligence

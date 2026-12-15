@@ -1,0 +1,87 @@
+unique_name: Patient
+object_type: dimension
+label: Patient
+description: Patient. Age band > Patient. Patient counts are distinct patients.
+hierarchies:
+- unique_name: Age Band Hierarchy
+  label: Age Band > Patient
+  levels:
+  - unique_name: Age Band
+  - unique_name: Patient Name
+    secondary_attributes:
+    - unique_name: MRN
+      label: MRN
+      dataset: dim_patient
+      name_column: mrn
+      key_columns:
+      - mrn
+    - unique_name: Birth Date
+      label: Birth Date
+      dataset: dim_patient
+      name_column: birth_date
+      key_columns:
+      - birth_date
+    - unique_name: Age Years
+      label: Age (Years)
+      dataset: dim_patient
+      name_column: age_years
+      key_columns:
+      - age_years
+    - unique_name: Sex
+      label: Sex
+      dataset: dim_patient
+      name_column: sex
+      key_columns:
+      - sex
+    - unique_name: Home Region
+      label: Home Region
+      dataset: dim_patient
+      name_column: home_region
+      key_columns:
+      - home_region
+    - unique_name: Home City
+      label: Home City
+      dataset: dim_patient
+      name_column: home_city
+      key_columns:
+      - home_city
+    - unique_name: Smoking Status
+      label: Smoking Status
+      description: Never Smoker, Former Smoker or Current Smoker.
+      dataset: dim_patient
+      name_column: smoking_status
+      key_columns:
+      - smoking_status
+    - unique_name: Smoker
+      label: Smoker / Non-Smoker
+      description: 'Does not smoke = smoking status is not ''Current Smoker'': never and former smokers are both Non-Smoker.'
+      dataset: dim_patient
+      name_column: non_smoker_label
+      key_columns:
+      - non_smoker_label
+    - unique_name: Age 65 and Over
+      label: Age 65 and Over
+      description: '''65 and Over'' when age in years is 65 or more.'
+      dataset: dim_patient
+      name_column: age_65_plus_label
+      key_columns:
+      - age_65_plus_label
+    - unique_name: Primary Coverage Type
+      label: Primary Coverage Type
+      dataset: dim_patient
+      name_column: primary_coverage_type
+      key_columns:
+      - primary_coverage_type
+level_attributes:
+- unique_name: Age Band
+  label: Age Band
+  dataset: dim_patient
+  name_column: age_band
+  key_columns:
+  - age_band
+- unique_name: Patient Name
+  label: Patient
+  dataset: dim_patient
+  name_column: patient_name
+  key_columns:
+  - patient_key

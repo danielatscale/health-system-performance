@@ -1,0 +1,50 @@
+unique_name: Care Gap Attributes
+object_type: dimension
+label: Care Gap
+description: Attributes of a care gap, as of 2026-12-15.
+is_degenerate: true
+hierarchies:
+- unique_name: Gap Status Hierarchy
+  label: Gap Status
+  levels:
+  - unique_name: Gap Status
+- unique_name: Appointment Scheduled Hierarchy
+  label: Appointment Scheduled
+  levels:
+  - unique_name: Appointment Scheduled
+- unique_name: Due Window Hierarchy
+  label: Due Window
+  levels:
+  - unique_name: Due Window
+- unique_name: Days Until Due Hierarchy
+  label: Days Until Due
+  levels:
+  - unique_name: Days Until Due
+level_attributes:
+- unique_name: Gap Status
+  label: Gap Status
+  dataset: fact_care_gap
+  name_column: gap_status
+  key_columns:
+  - gap_status
+- unique_name: Appointment Scheduled
+  label: Appointment Scheduled
+  description: Whether the patient has an appointment booked for the gap.
+  dataset: fact_care_gap
+  name_column: appointment_scheduled_label
+  key_columns:
+  - appointment_scheduled_label
+- unique_name: Due Window
+  label: Due Window
+  description: 'Days until due as of 2026-12-15: Due Tomorrow = 2026-12-16; Due in 2 to 30 Days with Due Tomorrow = the next month (to 2027-01-14).'
+  dataset: fact_care_gap
+  name_column: due_window
+  key_columns:
+  - due_window
+- unique_name: Days Until Due
+  label: Days Until Due
+  description: Days from 2026-12-15 to the due date; negative = overdue.
+  dataset: fact_care_gap
+  name_column: days_until_due
+  key_columns:
+  - days_until_due

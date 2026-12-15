@@ -1,0 +1,10 @@
+unique_name: paid_claims
+object_type: metric
+label: Paid Claims
+description: Claims with a first payment.
+calculation_method: sum
+dataset: fact_claim
+column: paid_claim_flag
+format: '#,##0'
+unrelated_dimensions_handling: empty
+folder: Claims

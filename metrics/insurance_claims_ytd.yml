@@ -1,0 +1,7 @@
+unique_name: insurance_claims_ytd
+object_type: metric_calc
+label: Insurance Claims Year to Date
+description: Insurance Claims from the start of the calendar year to the current period.
+expression: Aggregate(PeriodsToDate([Date].[Calendar].[Year], [Date].[Calendar].CurrentMember), [Measures].[insurance_claims])
+format: '#,##0'
+folder: Time Intelligence

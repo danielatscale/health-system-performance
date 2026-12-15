@@ -1,0 +1,51 @@
+tables:
+- name: fact_account_transaction
+  schema: HEALTH_SYSTEM_PERFORMANCE
+  row_count: 2316238
+  declared_primary_key: [transaction_id]
+  columns:
+  - name: transaction_id
+    type: BIGINT
+  - name: claim_id
+    type: BIGINT
+  - name: encounter_id
+    type: BIGINT
+  - name: patient_key
+    type: INTEGER
+  - name: facility_key
+    type: INTEGER
+    distinct_count: 5
+  - name: department_key
+    type: INTEGER
+  - name: provider_key
+    type: INTEGER
+  - name: payer_key
+    type: INTEGER
+    distinct_count: 11
+  - name: posting_date_key
+    type: INTEGER
+    distinct_count: 1079
+  - name: transaction_type
+    type: VARCHAR
+    distinct_count: 6
+  - name: payment_source
+    type: VARCHAR
+    distinct_count: 3
+  - name: transaction_amount
+    type: NUMERIC
+  - name: charge_amount
+    type: NUMERIC
+  - name: billed_amount
+    type: NUMERIC
+  - name: insurance_payment_amount
+    type: NUMERIC
+  - name: patient_payment_amount
+    type: NUMERIC
+  - name: contractual_adjustment_amount
+    type: NUMERIC
+  - name: writeoff_amount
+    type: NUMERIC
+  - name: ar_impact_amount
+    type: NUMERIC
+  - name: insurance_claim_count
+    type: INTEGER

@@ -1,0 +1,9 @@
+unique_name: contractual_adjustments
+object_type: metric
+label: Contractual Adjustments
+calculation_method: sum
+dataset: fact_account_transaction
+column: contractual_adjustment_amount
+format: $#,##0.00
+unrelated_dimensions_handling: empty
+folder: Revenue Cycle

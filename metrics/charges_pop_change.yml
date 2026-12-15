@@ -1,0 +1,7 @@
+unique_name: charges_pop_change
+object_type: metric_calc
+label: Charges Period over Period Change
+description: Charges minus its prior period (month over month at month level).
+expression: '[Measures].[charges] - [Measures].[charges_prior_period]'
+format: $#,##0.00
+folder: Time Intelligence

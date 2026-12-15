@@ -1,0 +1,36 @@
+unique_name: Diagnosis
+object_type: dimension
+label: Diagnosis
+description: Diagnosis (ICD-10). Diagnosis category > Diagnosis. Also called health condition.
+hierarchies:
+- unique_name: Diagnosis Hierarchy
+  label: Diagnosis Category > Diagnosis
+  levels:
+  - unique_name: Diagnosis Category
+  - unique_name: Diagnosis Name
+    secondary_attributes:
+    - unique_name: ICD10 Code
+      label: ICD-10 Code
+      dataset: dim_diagnosis
+      name_column: icd10_code
+      key_columns:
+      - icd10_code
+    - unique_name: Chronic Condition Flag
+      label: Chronic Condition Flag
+      dataset: dim_diagnosis
+      name_column: chronic_condition_flag
+      key_columns:
+      - chronic_condition_flag
+level_attributes:
+- unique_name: Diagnosis Category
+  label: Diagnosis Category
+  dataset: dim_diagnosis
+  name_column: diagnosis_category
+  key_columns:
+  - diagnosis_category
+- unique_name: Diagnosis Name
+  label: Diagnosis
+  dataset: dim_diagnosis
+  name_column: diagnosis_description
+  key_columns:
+  - diagnosis_key

@@ -1,0 +1,37 @@
+unique_name: Claim Attributes
+object_type: dimension
+label: Claim
+description: Attributes of a claim.
+is_degenerate: true
+hierarchies:
+- unique_name: Claim Status Hierarchy
+  label: Claim Status
+  levels:
+  - unique_name: Claim Status
+- unique_name: Claim Denied Hierarchy
+  label: Denied
+  levels:
+  - unique_name: Claim Denied
+- unique_name: Claim Insurance Type Hierarchy
+  label: Insurance Claim or Self-Pay
+  levels:
+  - unique_name: Claim Insurance Type
+level_attributes:
+- unique_name: Claim Status
+  label: Claim Status
+  dataset: fact_claim
+  name_column: claim_status
+  key_columns:
+  - claim_status
+- unique_name: Claim Denied
+  label: Denied
+  dataset: fact_claim
+  name_column: denied_label
+  key_columns:
+  - denied_label
+- unique_name: Claim Insurance Type
+  label: Insurance Claim or Self-Pay
+  dataset: fact_claim
+  name_column: insurance_claim_label
+  key_columns:
+  - insurance_claim_label

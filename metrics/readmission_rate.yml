@@ -1,0 +1,7 @@
+unique_name: readmission_rate
+object_type: metric_calc
+label: 30-Day Readmission Rate
+description: 'SUM(readmitted_within_30d_flag) / SUM(inpatient_discharge_flag) on inpatient encounters, by discharge date. A ratio: never summed.'
+expression: '[Measures].[readmissions_30d] / [Measures].[inpatient_discharges]'
+format: 0.0%
+folder: Readmissions and Length of Stay

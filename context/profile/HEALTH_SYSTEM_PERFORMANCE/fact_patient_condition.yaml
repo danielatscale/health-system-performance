@@ -1,0 +1,21 @@
+tables:
+- name: fact_patient_condition
+  schema: HEALTH_SYSTEM_PERFORMANCE
+  row_count: 244514
+  declared_primary_key: [patient_condition_id]
+  columns:
+  - name: patient_condition_id
+    type: BIGINT
+  - name: patient_key
+    type: INTEGER
+    distinct_count: 110951
+  - name: diagnosis_key
+    type: INTEGER
+    distinct_count: 16
+  - name: onset_date
+    type: DATE
+  - name: condition_status
+    type: VARCHAR
+    distinct_count: 2
+  - name: condition_count
+    type: INTEGER

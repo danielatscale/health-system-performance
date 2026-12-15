@@ -1,0 +1,7 @@
+unique_name: average_staffed_beds
+object_type: metric_calc
+label: Average Staffed Beds
+description: 'Staffed bed days / census days: average staffed beds over time.'
+expression: '[Measures].[staffed_bed_days] / [Measures].[census_days]'
+format: '#,##0.0'
+folder: Bed Capacity

@@ -1,0 +1,17 @@
+tables:
+- name: dim_department
+  schema: HEALTH_SYSTEM_PERFORMANCE
+  row_count: 17
+  declared_primary_key: [department_key]
+  columns:
+  - name: department_key
+    type: INTEGER
+    distinct_count: 17
+  - name: department_name
+    type: VARCHAR
+  - name: department_type
+    type: VARCHAR
+    distinct_count: 3
+  - name: service_line
+    type: VARCHAR
+    distinct_count: 13

@@ -1,0 +1,10 @@
+unique_name: emergency_room_visits
+object_type: metric
+label: Emergency Room Visits
+description: Encounters of class Emergency, by admit date.
+calculation_method: sum
+dataset: fact_encounter
+column: emergency_visit_flag
+format: '#,##0'
+unrelated_dimensions_handling: empty
+folder: Encounters

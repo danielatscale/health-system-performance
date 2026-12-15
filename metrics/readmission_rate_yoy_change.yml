@@ -1,0 +1,7 @@
+unique_name: readmission_rate_yoy_change
+object_type: metric_calc
+label: 30-Day Readmission Rate Year over Year Change
+description: 30-Day Readmission Rate minus the same period one year earlier.
+expression: '[Measures].[readmission_rate] - [Measures].[readmission_rate_prior_year]'
+format: 0.0%
+folder: Time Intelligence

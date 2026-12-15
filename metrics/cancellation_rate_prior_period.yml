@@ -1,0 +1,7 @@
+unique_name: cancellation_rate_prior_period
+object_type: metric_calc
+label: Cancellation Rate Prior Period
+description: Cancellation Rate in the previous period at the same level (prior month at month level, prior quarter at quarter level, prior year at year level).
+expression: ([Date].[Calendar].CurrentMember.PrevMember, [Measures].[cancellation_rate])
+format: 0.0%
+folder: Time Intelligence

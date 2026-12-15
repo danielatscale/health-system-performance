@@ -1,0 +1,19 @@
+unique_name: fact_patient_condition
+object_type: dataset
+label: Patient Conditions
+connection_id: Connection - HEALTH_SYSTEM_PERFORMANCE
+table: fact_patient_condition
+columns:
+- name: patient_condition_id
+  data_type: long
+- name: patient_key
+  data_type: int
+- name: diagnosis_key
+  data_type: int
+- name: onset_date
+  data_type: date
+- name: condition_status
+  data_type: string
+- name: condition_count
+  data_type: int
+description: 'Problem list: patient x chronic condition. Count distinct patients.'

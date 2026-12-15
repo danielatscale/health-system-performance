@@ -1,0 +1,7 @@
+unique_name: billings_yoy_change
+object_type: metric_calc
+label: Billings Year over Year Change
+description: Billings minus the same period one year earlier.
+expression: '[Measures].[billings] - [Measures].[billings_prior_year]'
+format: $#,##0.00
+folder: Time Intelligence

@@ -1,0 +1,7 @@
+unique_name: denial_rate
+object_type: metric_calc
+label: Denial Rate
+description: SUM(denied_flag) / SUM(insurance_claim_flag).
+expression: '[Measures].[denied_claims] / [Measures].[insurance_claims_billed_to_insurer]'
+format: 0.0%
+folder: Claims

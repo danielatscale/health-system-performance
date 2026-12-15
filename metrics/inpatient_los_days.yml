@@ -1,0 +1,10 @@
+unique_name: inpatient_los_days
+object_type: metric
+label: Inpatient Length of Stay Days
+description: Total length of stay days of inpatient discharges, by discharge date.
+calculation_method: sum
+dataset: fact_encounter_discharge
+column: inpatient_los_days
+format: '#,##0'
+unrelated_dimensions_handling: empty
+folder: Readmissions and Length of Stay

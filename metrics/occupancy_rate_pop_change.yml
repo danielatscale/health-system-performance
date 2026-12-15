@@ -1,0 +1,7 @@
+unique_name: occupancy_rate_pop_change
+object_type: metric_calc
+label: Occupancy Rate Period over Period Change
+description: Occupancy Rate minus its prior period (month over month at month level).
+expression: '[Measures].[occupancy_rate] - [Measures].[occupancy_rate_prior_period]'
+format: 0.0%
+folder: Time Intelligence

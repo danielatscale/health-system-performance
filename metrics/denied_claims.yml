@@ -1,0 +1,10 @@
+unique_name: denied_claims
+object_type: metric
+label: Denied Claims
+description: Denied claims, by service date.
+calculation_method: sum
+dataset: fact_claim
+column: denied_flag
+format: '#,##0'
+unrelated_dimensions_handling: empty
+folder: Claims

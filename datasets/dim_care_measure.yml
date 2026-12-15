@@ -1,0 +1,17 @@
+unique_name: dim_care_measure
+object_type: dataset
+label: Care Measure
+connection_id: Connection - HEALTH_SYSTEM_PERFORMANCE
+table: dim_care_measure
+columns:
+- name: measure_key
+  data_type: int
+- name: measure_name
+  data_type: string
+- name: measure_type
+  data_type: string
+- name: interval_months
+  data_type: int
+- name: measure_description
+  data_type: string
+description: Preventive screening or follow-up measure tracked as a care gap.

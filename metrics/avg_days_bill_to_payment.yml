@@ -1,0 +1,10 @@
+unique_name: avg_days_bill_to_payment
+object_type: metric
+label: Average Days Bill to First Payment
+description: Average days from bill to first payment, per claim. Unpaid claims have no payment days.
+calculation_method: average
+dataset: fact_claim
+column: days_bill_to_first_payment
+format: '#,##0.0'
+unrelated_dimensions_handling: empty
+folder: Claims

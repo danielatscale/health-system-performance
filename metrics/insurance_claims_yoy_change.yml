@@ -1,0 +1,7 @@
+unique_name: insurance_claims_yoy_change
+object_type: metric_calc
+label: Insurance Claims Year over Year Change
+description: Insurance Claims minus the same period one year earlier.
+expression: '[Measures].[insurance_claims] - [Measures].[insurance_claims_prior_year]'
+format: '#,##0'
+folder: Time Intelligence

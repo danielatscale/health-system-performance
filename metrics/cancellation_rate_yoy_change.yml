@@ -1,0 +1,7 @@
+unique_name: cancellation_rate_yoy_change
+object_type: metric_calc
+label: Cancellation Rate Year over Year Change
+description: Cancellation Rate minus the same period one year earlier.
+expression: '[Measures].[cancellation_rate] - [Measures].[cancellation_rate_prior_year]'
+format: 0.0%
+folder: Time Intelligence

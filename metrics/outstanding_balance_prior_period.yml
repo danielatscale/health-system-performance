@@ -1,0 +1,7 @@
+unique_name: outstanding_balance_prior_period
+object_type: metric_calc
+label: Outstanding Balance Prior Period
+description: Outstanding Balance in the previous period at the same level (prior month at month level, prior quarter at quarter level, prior year at year level).
+expression: ([Date].[Calendar].CurrentMember.PrevMember, [Measures].[outstanding_balance])
+format: $#,##0.00
+folder: Time Intelligence

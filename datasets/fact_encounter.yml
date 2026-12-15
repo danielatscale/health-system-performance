@@ -1,0 +1,53 @@
+unique_name: fact_encounter
+object_type: dataset
+label: Encounters
+connection_id: Connection - HEALTH_SYSTEM_PERFORMANCE
+table: fact_encounter
+columns:
+- name: encounter_id
+  data_type: long
+- name: patient_key
+  data_type: int
+- name: facility_key
+  data_type: int
+- name: department_key
+  data_type: int
+- name: attending_provider_key
+  data_type: int
+- name: primary_diagnosis_key
+  data_type: int
+- name: payer_key
+  data_type: int
+- name: admit_date_key
+  data_type: int
+- name: discharge_date_key
+  data_type: int
+- name: encounter_class
+  data_type: string
+- name: arrival_type
+  data_type: string
+- name: discharge_disposition
+  data_type: string
+- name: appointment_id
+  data_type: long
+- name: length_of_stay_days
+  data_type: int
+- name: inpatient_discharge_flag
+  data_type: int
+- name: readmitted_within_30d_flag
+  data_type: int
+- name: is_readmission_flag
+  data_type: int
+- name: encounter_count
+  data_type: int
+  sql: '1'
+- name: emergency_visit_flag
+  data_type: int
+  sql: CASE WHEN encounter_class = 'Emergency' THEN 1 ELSE 0 END
+- name: inpatient_admission_flag
+  data_type: int
+  sql: CASE WHEN encounter_class = 'Inpatient' THEN 1 ELSE 0 END
+- name: outpatient_visit_flag
+  data_type: int
+  sql: CASE WHEN encounter_class = 'Outpatient' THEN 1 ELSE 0 END
+description: 'One encounter (inpatient stay, emergency room visit or outpatient visit by appointment). Default date: admit date.'

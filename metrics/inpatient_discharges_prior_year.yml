@@ -1,0 +1,7 @@
+unique_name: inpatient_discharges_prior_year
+object_type: metric_calc
+label: Inpatient Discharges Prior Year
+description: Inpatient Discharges in the same period one year earlier.
+expression: (ParallelPeriod([Date].[Calendar].[Year], 1, [Date].[Calendar].CurrentMember), [Measures].[inpatient_discharges])
+format: '#,##0'
+folder: Time Intelligence

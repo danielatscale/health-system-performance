@@ -1,0 +1,59 @@
+tables:
+- name: fact_claim
+  schema: HEALTH_SYSTEM_PERFORMANCE
+  row_count: 499589
+  declared_primary_key: [claim_id]
+  columns:
+  - name: claim_id
+    type: BIGINT
+  - name: encounter_id
+    type: BIGINT
+  - name: patient_key
+    type: INTEGER
+  - name: facility_key
+    type: INTEGER
+    distinct_count: 5
+  - name: department_key
+    type: INTEGER
+  - name: provider_key
+    type: INTEGER
+  - name: payer_key
+    type: INTEGER
+    distinct_count: 11
+  - name: diagnosis_key
+    type: INTEGER
+  - name: service_date_key
+    type: INTEGER
+  - name: bill_date_key
+    type: INTEGER
+  - name: first_payment_date_key
+    type: INTEGER
+  - name: claim_status
+    type: VARCHAR
+    distinct_count: 6
+  - name: insurance_claim_flag
+    type: INTEGER
+  - name: denied_flag
+    type: INTEGER
+  - name: charge_amount
+    type: NUMERIC
+  - name: billed_amount
+    type: NUMERIC
+  - name: allowed_amount
+    type: NUMERIC
+  - name: contractual_adjustment_amount
+    type: NUMERIC
+  - name: insurance_paid_amount
+    type: NUMERIC
+  - name: patient_paid_amount
+    type: NUMERIC
+  - name: writeoff_amount
+    type: NUMERIC
+  - name: outstanding_balance_amount
+    type: NUMERIC
+  - name: days_service_to_bill
+    type: INTEGER
+  - name: days_bill_to_first_payment
+    type: INTEGER
+  - name: days_service_to_first_payment
+    type: INTEGER

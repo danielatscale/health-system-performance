@@ -1,0 +1,44 @@
+tables:
+- name: dim_date
+  schema: HEALTH_SYSTEM_PERFORMANCE
+  row_count: 1155
+  declared_primary_key: [date_key]
+  columns:
+  - name: date_key
+    type: INTEGER
+    distinct_count: 1155
+  - name: full_date
+    type: DATE
+    distinct_count: 1155
+  - name: year
+    type: INTEGER
+    distinct_count: 4
+  - name: quarter
+    type: INTEGER
+  - name: quarter_label
+    type: VARCHAR
+    distinct_count: 13
+  - name: month
+    type: INTEGER
+  - name: month_name
+    type: VARCHAR
+  - name: year_month
+    type: VARCHAR
+    distinct_count: 38
+  - name: month_start_date
+    type: DATE
+  - name: month_end_date
+    type: DATE
+  - name: week_start_date
+    type: DATE
+  - name: day_of_week
+    type: INTEGER
+  - name: day_name
+    type: VARCHAR
+  - name: is_weekend_flag
+    type: INTEGER
+  - name: is_month_end_flag
+    type: INTEGER
+    distinct_count: 2
+  - name: fiscal_year
+    type: INTEGER

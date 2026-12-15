@@ -1,0 +1,10 @@
+unique_name: occupied_bed_days
+object_type: metric
+label: Occupied Bed Days
+description: Sum of occupied beds (midnight census) over unit-days. Additive over time.
+calculation_method: sum
+dataset: fact_bed_census_daily
+column: occupied_beds
+format: '#,##0'
+unrelated_dimensions_handling: empty
+folder: Bed Capacity

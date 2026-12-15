@@ -1,0 +1,7 @@
+unique_name: avg_days_bill_to_payment_prior_period
+object_type: metric_calc
+label: Average Days Bill to First Payment Prior Period
+description: Average Days Bill to First Payment in the previous period at the same level (prior month at month level, prior quarter at quarter level, prior year at year level).
+expression: ([Date].[Calendar].CurrentMember.PrevMember, [Measures].[avg_days_bill_to_payment])
+format: '#,##0.0'
+folder: Time Intelligence

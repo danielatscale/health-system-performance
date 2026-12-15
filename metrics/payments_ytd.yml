@@ -1,0 +1,7 @@
+unique_name: payments_ytd
+object_type: metric_calc
+label: Payments Year to Date
+description: Payments from the start of the calendar year to the current period.
+expression: Aggregate(PeriodsToDate([Date].[Calendar].[Year], [Date].[Calendar].CurrentMember), [Measures].[payments])
+format: $#,##0.00
+folder: Time Intelligence

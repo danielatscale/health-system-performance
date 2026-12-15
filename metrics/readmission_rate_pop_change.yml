@@ -1,0 +1,7 @@
+unique_name: readmission_rate_pop_change
+object_type: metric_calc
+label: 30-Day Readmission Rate Period over Period Change
+description: 30-Day Readmission Rate minus its prior period (month over month at month level).
+expression: '[Measures].[readmission_rate] - [Measures].[readmission_rate_prior_period]'
+format: 0.0%
+folder: Time Intelligence

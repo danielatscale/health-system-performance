@@ -1,0 +1,10 @@
+unique_name: payments
+object_type: metric
+label: Payments
+description: Insurance payments + patient payments, on the payment date. Payment source = Insurer or Patient.
+calculation_method: sum
+dataset: fact_account_transaction
+column: payment_amount
+format: $#,##0.00
+unrelated_dimensions_handling: empty
+folder: Revenue Cycle

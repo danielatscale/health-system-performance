@@ -1,0 +1,10 @@
+unique_name: patient_conditions
+object_type: metric
+label: Patient Conditions
+description: Patient x condition pairs on the problem list.
+calculation_method: sum
+dataset: fact_patient_condition
+column: condition_count
+format: '#,##0'
+unrelated_dimensions_handling: empty
+folder: Population

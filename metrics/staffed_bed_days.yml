@@ -1,0 +1,10 @@
+unique_name: staffed_bed_days
+object_type: metric
+label: Staffed Bed Days
+description: Sum of staffed beds over unit-days. Additive over time.
+calculation_method: sum
+dataset: fact_bed_census_daily
+column: staffed_beds
+format: '#,##0'
+unrelated_dimensions_handling: empty
+folder: Bed Capacity

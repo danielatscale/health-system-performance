@@ -1,0 +1,10 @@
+unique_name: readmission_encounters
+object_type: metric
+label: Readmission Encounters
+description: Encounters that are themselves a readmission within 30 days of a prior discharge, by admit date.
+calculation_method: sum
+dataset: fact_encounter
+column: is_readmission_flag
+format: '#,##0'
+unrelated_dimensions_handling: empty
+folder: Encounters

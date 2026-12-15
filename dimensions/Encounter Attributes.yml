@@ -1,0 +1,38 @@
+unique_name: Encounter Attributes
+object_type: dimension
+label: Encounter
+description: Attributes of an encounter.
+is_degenerate: true
+hierarchies:
+- unique_name: Encounter Class Hierarchy
+  label: Encounter Class
+  levels:
+  - unique_name: Encounter Class
+- unique_name: Arrival Type Hierarchy
+  label: Arrival Type
+  levels:
+  - unique_name: Arrival Type
+- unique_name: Discharge Disposition Hierarchy
+  label: Discharge Disposition
+  levels:
+  - unique_name: Discharge Disposition
+level_attributes:
+- unique_name: Encounter Class
+  label: Encounter Class
+  description: Inpatient, Emergency (emergency room) or Outpatient (visit by appointment).
+  dataset: fact_encounter
+  name_column: encounter_class
+  key_columns:
+  - encounter_class
+- unique_name: Arrival Type
+  label: Arrival Type
+  dataset: fact_encounter
+  name_column: arrival_type
+  key_columns:
+  - arrival_type
+- unique_name: Discharge Disposition
+  label: Discharge Disposition
+  dataset: fact_encounter
+  name_column: discharge_disposition
+  key_columns:
+  - discharge_disposition

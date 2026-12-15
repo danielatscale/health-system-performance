@@ -1,0 +1,7 @@
+unique_name: inpatient_discharges_ytd
+object_type: metric_calc
+label: Inpatient Discharges Year to Date
+description: Inpatient Discharges from the start of the calendar year to the current period.
+expression: Aggregate(PeriodsToDate([Date].[Calendar].[Year], [Date].[Calendar].CurrentMember), [Measures].[inpatient_discharges])
+format: '#,##0'
+folder: Time Intelligence

@@ -1,0 +1,14 @@
+unique_name: open_claims
+object_type: metric
+label: Open Claims
+description: Open claims at the last snapshot.
+calculation_method: sum
+dataset: fact_ar_snapshot_monthly
+column: open_claim_count
+format: '#,##0'
+unrelated_dimensions_handling: empty
+folder: Accounts Receivable
+semi_additive:
+  position: last
+  relationships:
+  - fact_ar_snapshot_monthly_snapshot_date_key

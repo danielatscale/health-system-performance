@@ -1,0 +1,7 @@
+unique_name: pct_ar_over_90_days
+object_type: metric_calc
+label: '% AR Over 90 Days'
+description: AR over 90 days / outstanding balance.
+expression: '[Measures].[ar_over_90_days] / [Measures].[outstanding_balance]'
+format: 0.0%
+folder: Accounts Receivable

@@ -1,0 +1,614 @@
+unique_name: health_system_performance_live_demo_dec_15
+object_type: model
+label: Health System Performance
+description: 'Health system performance: population, clinical quality (readmissions), capacity (occupancy, appointments), revenue cycle (charges, billings, payments, AR) and care gaps for five hospitals.
+  Data 2024-01-01 to 2026-12-14; as-of date 2026-12-15 (last month = November 2026, last quarter = Q3 2026). Currency USD. Fiscal year = calendar year.'
+relationships:
+- unique_name: fact_encounter_admit_date_key
+  from:
+    dataset: fact_encounter
+    join_columns:
+    - admit_date_key
+  to:
+    dimension: Date
+    level: Day
+- unique_name: fact_encounter_discharge_date_key_discharge
+  from:
+    dataset: fact_encounter
+    join_columns:
+    - discharge_date_key
+  to:
+    dimension: Date
+    level: Day
+  role_play: Discharge {0}
+- unique_name: fact_encounter_facility_key
+  from:
+    dataset: fact_encounter
+    join_columns:
+    - facility_key
+  to:
+    dimension: Facility
+    level: Facility Name
+- unique_name: fact_encounter_department_key
+  from:
+    dataset: fact_encounter
+    join_columns:
+    - department_key
+  to:
+    dimension: Department
+    level: Department Name
+- unique_name: fact_encounter_patient_key
+  from:
+    dataset: fact_encounter
+    join_columns:
+    - patient_key
+  to:
+    dimension: Patient
+    level: Patient Name
+- unique_name: fact_encounter_payer_key
+  from:
+    dataset: fact_encounter
+    join_columns:
+    - payer_key
+  to:
+    dimension: Payer
+    level: Payer Name
+- unique_name: fact_encounter_primary_diagnosis_key
+  from:
+    dataset: fact_encounter
+    join_columns:
+    - primary_diagnosis_key
+  to:
+    dimension: Diagnosis
+    level: Diagnosis Name
+- unique_name: fact_encounter_attending_provider_key
+  from:
+    dataset: fact_encounter
+    join_columns:
+    - attending_provider_key
+  to:
+    dimension: Provider
+    level: Provider Name
+- unique_name: fact_encounter_discharge_discharge_date_key
+  from:
+    dataset: fact_encounter_discharge
+    join_columns:
+    - discharge_date_key
+  to:
+    dimension: Date
+    level: Day
+- unique_name: fact_encounter_discharge_admit_date_key_admit
+  from:
+    dataset: fact_encounter_discharge
+    join_columns:
+    - admit_date_key
+  to:
+    dimension: Date
+    level: Day
+  role_play: Admit {0}
+- unique_name: fact_encounter_discharge_facility_key
+  from:
+    dataset: fact_encounter_discharge
+    join_columns:
+    - facility_key
+  to:
+    dimension: Facility
+    level: Facility Name
+- unique_name: fact_encounter_discharge_department_key
+  from:
+    dataset: fact_encounter_discharge
+    join_columns:
+    - department_key
+  to:
+    dimension: Department
+    level: Department Name
+- unique_name: fact_encounter_discharge_patient_key
+  from:
+    dataset: fact_encounter_discharge
+    join_columns:
+    - patient_key
+  to:
+    dimension: Patient
+    level: Patient Name
+- unique_name: fact_encounter_discharge_payer_key
+  from:
+    dataset: fact_encounter_discharge
+    join_columns:
+    - payer_key
+  to:
+    dimension: Payer
+    level: Payer Name
+- unique_name: fact_encounter_discharge_primary_diagnosis_key
+  from:
+    dataset: fact_encounter_discharge
+    join_columns:
+    - primary_diagnosis_key
+  to:
+    dimension: Diagnosis
+    level: Diagnosis Name
+- unique_name: fact_encounter_discharge_attending_provider_key
+  from:
+    dataset: fact_encounter_discharge
+    join_columns:
+    - attending_provider_key
+  to:
+    dimension: Provider
+    level: Provider Name
+- unique_name: fact_appointment_scheduled_date_key
+  from:
+    dataset: fact_appointment
+    join_columns:
+    - scheduled_date_key
+  to:
+    dimension: Date
+    level: Day
+- unique_name: fact_appointment_booked_date_key_booked
+  from:
+    dataset: fact_appointment
+    join_columns:
+    - booked_date_key
+  to:
+    dimension: Date
+    level: Day
+  role_play: Booked {0}
+- unique_name: fact_appointment_cancelled_date_key_cancelled
+  from:
+    dataset: fact_appointment
+    join_columns:
+    - cancelled_date_key
+  to:
+    dimension: Date
+    level: Day
+  role_play: Cancelled {0}
+- unique_name: fact_appointment_facility_key
+  from:
+    dataset: fact_appointment
+    join_columns:
+    - facility_key
+  to:
+    dimension: Facility
+    level: Facility Name
+- unique_name: fact_appointment_department_key
+  from:
+    dataset: fact_appointment
+    join_columns:
+    - department_key
+  to:
+    dimension: Department
+    level: Department Name
+- unique_name: fact_appointment_patient_key
+  from:
+    dataset: fact_appointment
+    join_columns:
+    - patient_key
+  to:
+    dimension: Patient
+    level: Patient Name
+- unique_name: fact_appointment_provider_key
+  from:
+    dataset: fact_appointment
+    join_columns:
+    - provider_key
+  to:
+    dimension: Provider
+    level: Provider Name
+- unique_name: fact_bed_census_daily_census_date_key
+  from:
+    dataset: fact_bed_census_daily
+    join_columns:
+    - census_date_key
+  to:
+    dimension: Date
+    level: Day
+- unique_name: fact_bed_census_daily_facility_key
+  from:
+    dataset: fact_bed_census_daily
+    join_columns:
+    - facility_key
+  to:
+    dimension: Facility
+    level: Facility Name
+- unique_name: fact_bed_census_daily_department_key
+  from:
+    dataset: fact_bed_census_daily
+    join_columns:
+    - department_key
+  to:
+    dimension: Department
+    level: Department Name
+- unique_name: fact_claim_service_date_key
+  from:
+    dataset: fact_claim
+    join_columns:
+    - service_date_key
+  to:
+    dimension: Date
+    level: Day
+- unique_name: fact_claim_bill_date_key_bill
+  from:
+    dataset: fact_claim
+    join_columns:
+    - bill_date_key
+  to:
+    dimension: Date
+    level: Day
+  role_play: Bill {0}
+- unique_name: fact_claim_first_payment_date_key_first_payment
+  from:
+    dataset: fact_claim
+    join_columns:
+    - first_payment_date_key
+  to:
+    dimension: Date
+    level: Day
+  role_play: First Payment {0}
+- unique_name: fact_claim_facility_key
+  from:
+    dataset: fact_claim
+    join_columns:
+    - facility_key
+  to:
+    dimension: Facility
+    level: Facility Name
+- unique_name: fact_claim_department_key
+  from:
+    dataset: fact_claim
+    join_columns:
+    - department_key
+  to:
+    dimension: Department
+    level: Department Name
+- unique_name: fact_claim_patient_key
+  from:
+    dataset: fact_claim
+    join_columns:
+    - patient_key
+  to:
+    dimension: Patient
+    level: Patient Name
+- unique_name: fact_claim_payer_key
+  from:
+    dataset: fact_claim
+    join_columns:
+    - payer_key
+  to:
+    dimension: Payer
+    level: Payer Name
+- unique_name: fact_claim_diagnosis_key
+  from:
+    dataset: fact_claim
+    join_columns:
+    - diagnosis_key
+  to:
+    dimension: Diagnosis
+    level: Diagnosis Name
+- unique_name: fact_claim_provider_key
+  from:
+    dataset: fact_claim
+    join_columns:
+    - provider_key
+  to:
+    dimension: Provider
+    level: Provider Name
+- unique_name: fact_account_transaction_posting_date_key
+  from:
+    dataset: fact_account_transaction
+    join_columns:
+    - posting_date_key
+  to:
+    dimension: Date
+    level: Day
+- unique_name: fact_account_transaction_facility_key
+  from:
+    dataset: fact_account_transaction
+    join_columns:
+    - facility_key
+  to:
+    dimension: Facility
+    level: Facility Name
+- unique_name: fact_account_transaction_department_key
+  from:
+    dataset: fact_account_transaction
+    join_columns:
+    - department_key
+  to:
+    dimension: Department
+    level: Department Name
+- unique_name: fact_account_transaction_patient_key
+  from:
+    dataset: fact_account_transaction
+    join_columns:
+    - patient_key
+  to:
+    dimension: Patient
+    level: Patient Name
+- unique_name: fact_account_transaction_payer_key
+  from:
+    dataset: fact_account_transaction
+    join_columns:
+    - payer_key
+  to:
+    dimension: Payer
+    level: Payer Name
+- unique_name: fact_account_transaction_provider_key
+  from:
+    dataset: fact_account_transaction
+    join_columns:
+    - provider_key
+  to:
+    dimension: Provider
+    level: Provider Name
+- unique_name: fact_ar_snapshot_monthly_snapshot_date_key
+  from:
+    dataset: fact_ar_snapshot_monthly
+    join_columns:
+    - snapshot_date_key
+  to:
+    dimension: Date
+    level: Day
+- unique_name: fact_ar_snapshot_monthly_facility_key
+  from:
+    dataset: fact_ar_snapshot_monthly
+    join_columns:
+    - facility_key
+  to:
+    dimension: Facility
+    level: Facility Name
+- unique_name: fact_ar_snapshot_monthly_department_key
+  from:
+    dataset: fact_ar_snapshot_monthly
+    join_columns:
+    - department_key
+  to:
+    dimension: Department
+    level: Department Name
+- unique_name: fact_ar_snapshot_monthly_payer_key
+  from:
+    dataset: fact_ar_snapshot_monthly
+    join_columns:
+    - payer_key
+  to:
+    dimension: Payer
+    level: Payer Name
+- unique_name: fact_care_gap_due_date_key
+  from:
+    dataset: fact_care_gap
+    join_columns:
+    - due_date_key
+  to:
+    dimension: Date
+    level: Day
+- unique_name: fact_care_gap_last_completed_date_key_last_completed
+  from:
+    dataset: fact_care_gap
+    join_columns:
+    - last_completed_date_key
+  to:
+    dimension: Date
+    level: Day
+  role_play: Last Completed {0}
+- unique_name: fact_care_gap_measure_key
+  from:
+    dataset: fact_care_gap
+    join_columns:
+    - measure_key
+  to:
+    dimension: Care Measure
+    level: Care Measure Name
+- unique_name: fact_care_gap_facility_key
+  from:
+    dataset: fact_care_gap
+    join_columns:
+    - facility_key
+  to:
+    dimension: Facility
+    level: Facility Name
+- unique_name: fact_care_gap_patient_key
+  from:
+    dataset: fact_care_gap
+    join_columns:
+    - patient_key
+  to:
+    dimension: Patient
+    level: Patient Name
+- unique_name: fact_care_gap_pcp_provider_key
+  from:
+    dataset: fact_care_gap
+    join_columns:
+    - pcp_provider_key
+  to:
+    dimension: Provider
+    level: Provider Name
+- unique_name: fact_patient_condition_patient_key
+  from:
+    dataset: fact_patient_condition
+    join_columns:
+    - patient_key
+  to:
+    dimension: Patient
+    level: Patient Name
+- unique_name: fact_patient_condition_diagnosis_key
+  from:
+    dataset: fact_patient_condition
+    join_columns:
+    - diagnosis_key
+  to:
+    dimension: Diagnosis
+    level: Diagnosis Name
+dimensions:
+- Encounter Attributes
+- Appointment Attributes
+- Claim Attributes
+- Transaction Attributes
+- Care Gap Attributes
+- Condition Attributes
+metrics:
+- unique_name: encounters
+- unique_name: emergency_room_visits
+- unique_name: inpatient_admissions
+- unique_name: outpatient_visits
+- unique_name: readmission_encounters
+- unique_name: encounter_patients
+- unique_name: inpatient_discharges
+- unique_name: readmissions_30d
+- unique_name: inpatient_los_days
+- unique_name: discharged_patients
+- unique_name: readmission_rate
+- unique_name: average_length_of_stay
+- unique_name: appointments
+- unique_name: cancelled_appointments
+- unique_name: no_show_appointments
+- unique_name: completed_appointments
+- unique_name: appointment_patients
+- unique_name: average_lead_time_days
+- unique_name: cancellation_rate
+- unique_name: no_show_rate
+- unique_name: staffed_bed_days
+- unique_name: occupied_bed_days
+- unique_name: available_bed_days
+- unique_name: census_admissions
+- unique_name: census_discharges
+- unique_name: census_days
+- unique_name: staffed_beds
+- unique_name: occupied_beds
+- unique_name: available_beds
+- unique_name: occupancy_rate
+- unique_name: average_daily_census
+- unique_name: average_staffed_beds
+- unique_name: claims
+- unique_name: insurance_claims_billed_to_insurer
+- unique_name: denied_claims
+- unique_name: paid_claims
+- unique_name: claim_charge_amount
+- unique_name: claim_billed_amount
+- unique_name: claim_allowed_amount
+- unique_name: claim_contractual_adjustment_amount
+- unique_name: claim_insurance_paid_amount
+- unique_name: claim_patient_paid_amount
+- unique_name: claim_writeoff_amount
+- unique_name: claim_open_balance_amount
+- unique_name: claim_patients
+- unique_name: avg_days_service_to_bill
+- unique_name: avg_days_bill_to_payment
+- unique_name: avg_days_service_to_payment
+- unique_name: denial_rate
+- unique_name: charges
+- unique_name: billings
+- unique_name: insurance_claims
+- unique_name: insurance_payments
+- unique_name: patient_payments
+- unique_name: payments
+- unique_name: contractual_adjustments
+- unique_name: writeoffs
+- unique_name: ar_change
+- unique_name: transactions
+- unique_name: payments_to_billings_ratio
+- unique_name: collection_ratio
+- unique_name: patient_share_of_payments
+- unique_name: outstanding_balance
+- unique_name: ar_0_30_days
+- unique_name: ar_31_60_days
+- unique_name: ar_61_90_days
+- unique_name: ar_over_90_days
+- unique_name: open_claims
+- unique_name: pct_ar_over_90_days
+- unique_name: care_gaps
+- unique_name: care_gaps_unscheduled
+- unique_name: care_gaps_scheduled
+- unique_name: patients_due
+- unique_name: patients_due_unscheduled
+- unique_name: avg_days_until_due
+- unique_name: pct_care_gaps_unscheduled
+- unique_name: patients_with_condition
+- unique_name: patient_conditions
+- unique_name: readmission_rate_prior_period
+- unique_name: readmission_rate_prior_year
+- unique_name: readmission_rate_pop_change
+- unique_name: readmission_rate_pop_change_pct
+- unique_name: readmission_rate_yoy_change
+- unique_name: readmission_rate_yoy_change_pct
+- unique_name: occupancy_rate_prior_period
+- unique_name: occupancy_rate_prior_year
+- unique_name: occupancy_rate_pop_change
+- unique_name: occupancy_rate_pop_change_pct
+- unique_name: occupancy_rate_yoy_change
+- unique_name: occupancy_rate_yoy_change_pct
+- unique_name: cancellation_rate_prior_period
+- unique_name: cancellation_rate_prior_year
+- unique_name: cancellation_rate_pop_change
+- unique_name: cancellation_rate_pop_change_pct
+- unique_name: cancellation_rate_yoy_change
+- unique_name: cancellation_rate_yoy_change_pct
+- unique_name: cancelled_appointments_prior_period
+- unique_name: cancelled_appointments_prior_year
+- unique_name: cancelled_appointments_pop_change
+- unique_name: cancelled_appointments_pop_change_pct
+- unique_name: cancelled_appointments_yoy_change
+- unique_name: cancelled_appointments_yoy_change_pct
+- unique_name: cancelled_appointments_ytd
+- unique_name: inpatient_discharges_prior_period
+- unique_name: inpatient_discharges_prior_year
+- unique_name: inpatient_discharges_pop_change
+- unique_name: inpatient_discharges_pop_change_pct
+- unique_name: inpatient_discharges_yoy_change
+- unique_name: inpatient_discharges_yoy_change_pct
+- unique_name: inpatient_discharges_ytd
+- unique_name: encounters_prior_period
+- unique_name: encounters_prior_year
+- unique_name: encounters_pop_change
+- unique_name: encounters_pop_change_pct
+- unique_name: encounters_yoy_change
+- unique_name: encounters_yoy_change_pct
+- unique_name: encounters_ytd
+- unique_name: charges_prior_period
+- unique_name: charges_prior_year
+- unique_name: charges_pop_change
+- unique_name: charges_pop_change_pct
+- unique_name: charges_yoy_change
+- unique_name: charges_yoy_change_pct
+- unique_name: charges_ytd
+- unique_name: billings_prior_period
+- unique_name: billings_prior_year
+- unique_name: billings_pop_change
+- unique_name: billings_pop_change_pct
+- unique_name: billings_yoy_change
+- unique_name: billings_yoy_change_pct
+- unique_name: billings_ytd
+- unique_name: payments_prior_period
+- unique_name: payments_prior_year
+- unique_name: payments_pop_change
+- unique_name: payments_pop_change_pct
+- unique_name: payments_yoy_change
+- unique_name: payments_yoy_change_pct
+- unique_name: payments_ytd
+- unique_name: insurance_claims_prior_period
+- unique_name: insurance_claims_prior_year
+- unique_name: insurance_claims_pop_change
+- unique_name: insurance_claims_pop_change_pct
+- unique_name: insurance_claims_yoy_change
+- unique_name: insurance_claims_yoy_change_pct
+- unique_name: insurance_claims_ytd
+- unique_name: outstanding_balance_prior_period
+- unique_name: outstanding_balance_prior_year
+- unique_name: outstanding_balance_pop_change
+- unique_name: outstanding_balance_pop_change_pct
+- unique_name: outstanding_balance_yoy_change
+- unique_name: outstanding_balance_yoy_change_pct
+- unique_name: payments_to_billings_ratio_prior_period
+- unique_name: payments_to_billings_ratio_prior_year
+- unique_name: payments_to_billings_ratio_pop_change
+- unique_name: payments_to_billings_ratio_pop_change_pct
+- unique_name: payments_to_billings_ratio_yoy_change
+- unique_name: payments_to_billings_ratio_yoy_change_pct
+- unique_name: avg_days_service_to_bill_prior_period
+- unique_name: avg_days_service_to_bill_prior_year
+- unique_name: avg_days_service_to_bill_pop_change
+- unique_name: avg_days_service_to_bill_pop_change_pct
+- unique_name: avg_days_service_to_bill_yoy_change
+- unique_name: avg_days_service_to_bill_yoy_change_pct
+- unique_name: avg_days_bill_to_payment_prior_period
+- unique_name: avg_days_bill_to_payment_prior_year
+- unique_name: avg_days_bill_to_payment_pop_change
+- unique_name: avg_days_bill_to_payment_pop_change_pct
+- unique_name: avg_days_bill_to_payment_yoy_change
+- unique_name: avg_days_bill_to_payment_yoy_change_pct

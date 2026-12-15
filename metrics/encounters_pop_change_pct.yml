@@ -1,0 +1,7 @@
+unique_name: encounters_pop_change_pct
+object_type: metric_calc
+label: Encounters Period over Period Change %
+description: Relative change of Encounters against the prior period.
+expression: IIF([Measures].[encounters_prior_period] = 0 OR IsEmpty([Measures].[encounters_prior_period]), NULL, ([Measures].[encounters] - [Measures].[encounters_prior_period]) / [Measures].[encounters_prior_period])
+format: 0.0%
+folder: Time Intelligence

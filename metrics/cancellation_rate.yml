@@ -1,0 +1,7 @@
+unique_name: cancellation_rate
+object_type: metric_calc
+label: Cancellation Rate
+description: Cancelled appointments / all appointments, by scheduled date.
+expression: '[Measures].[cancelled_appointments] / [Measures].[appointments]'
+format: 0.0%
+folder: Appointments

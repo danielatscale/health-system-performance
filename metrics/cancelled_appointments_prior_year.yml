@@ -1,0 +1,7 @@
+unique_name: cancelled_appointments_prior_year
+object_type: metric_calc
+label: Appointment Cancellations Prior Year
+description: Appointment Cancellations in the same period one year earlier.
+expression: (ParallelPeriod([Date].[Calendar].[Year], 1, [Date].[Calendar].CurrentMember), [Measures].[cancelled_appointments])
+format: '#,##0'
+folder: Time Intelligence

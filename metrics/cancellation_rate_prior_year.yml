@@ -1,0 +1,7 @@
+unique_name: cancellation_rate_prior_year
+object_type: metric_calc
+label: Cancellation Rate Prior Year
+description: Cancellation Rate in the same period one year earlier.
+expression: (ParallelPeriod([Date].[Calendar].[Year], 1, [Date].[Calendar].CurrentMember), [Measures].[cancellation_rate])
+format: 0.0%
+folder: Time Intelligence

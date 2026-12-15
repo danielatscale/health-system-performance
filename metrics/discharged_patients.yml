@@ -1,0 +1,10 @@
+unique_name: discharged_patients
+object_type: metric
+label: Discharged Patients
+description: Distinct patients with an encounter, by discharge date.
+calculation_method: count distinct
+dataset: fact_encounter_discharge
+column: patient_key
+format: '#,##0'
+unrelated_dimensions_handling: empty
+folder: Readmissions and Length of Stay

@@ -1,0 +1,8 @@
+unique_name: avg_days_service_to_bill_pop_change_pct
+object_type: metric_calc
+label: Average Days Service to Bill Period over Period Change %
+description: Relative change of Average Days Service to Bill against the prior period.
+expression: IIF([Measures].[avg_days_service_to_bill_prior_period] = 0 OR IsEmpty([Measures].[avg_days_service_to_bill_prior_period]), NULL, ([Measures].[avg_days_service_to_bill] - [Measures].[avg_days_service_to_bill_prior_period])
+  / [Measures].[avg_days_service_to_bill_prior_period])
+format: 0.0%
+folder: Time Intelligence

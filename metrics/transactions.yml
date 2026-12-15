@@ -1,0 +1,9 @@
+unique_name: transactions
+object_type: metric
+label: Ledger Transactions
+calculation_method: sum
+dataset: fact_account_transaction
+column: transaction_count
+format: '#,##0'
+unrelated_dimensions_handling: empty
+folder: Revenue Cycle

@@ -1,0 +1,7 @@
+unique_name: avg_days_service_to_bill_pop_change
+object_type: metric_calc
+label: Average Days Service to Bill Period over Period Change
+description: Average Days Service to Bill minus its prior period (month over month at month level).
+expression: '[Measures].[avg_days_service_to_bill] - [Measures].[avg_days_service_to_bill_prior_period]'
+format: '#,##0.0'
+folder: Time Intelligence

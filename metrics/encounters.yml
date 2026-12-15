@@ -1,0 +1,10 @@
+unique_name: encounters
+object_type: metric
+label: Encounters
+description: Number of encounters (visits), by admit date.
+calculation_method: sum
+dataset: fact_encounter
+column: encounter_count
+format: '#,##0'
+unrelated_dimensions_handling: empty
+folder: Encounters

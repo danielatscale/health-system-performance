@@ -1,0 +1,10 @@
+unique_name: care_gaps_unscheduled
+object_type: metric
+label: Care Gaps Without Appointment
+description: Care gaps with no appointment scheduled.
+calculation_method: sum
+dataset: fact_care_gap
+column: unscheduled_care_gap_count
+format: '#,##0'
+unrelated_dimensions_handling: empty
+folder: Care Gaps

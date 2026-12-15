@@ -1,0 +1,82 @@
+unique_name: Date
+object_type: dimension
+label: Date
+description: 'Calendar: Year > Quarter > Month > Day. Fiscal year = calendar year. As-of date 2026-12-15.'
+type: time
+hierarchies:
+- unique_name: Calendar
+  label: Calendar
+  levels:
+  - unique_name: Year
+  - unique_name: Quarter
+  - unique_name: Month
+    secondary_attributes:
+    - unique_name: Month Name
+      label: Month Name
+      dataset: dim_date
+      name_column: month_name
+      key_columns:
+      - month_name
+  - unique_name: Day
+    secondary_attributes:
+    - unique_name: Day Name
+      label: Day Name
+      dataset: dim_date
+      name_column: day_name
+      key_columns:
+      - day_name
+    - unique_name: Is Weekend
+      label: Is Weekend
+      dataset: dim_date
+      name_column: is_weekend_flag
+      key_columns:
+      - is_weekend_flag
+    - unique_name: Is Month End
+      label: Is Month End
+      dataset: dim_date
+      name_column: is_month_end_flag
+      key_columns:
+      - is_month_end_flag
+    - unique_name: Fiscal Year
+      label: Fiscal Year
+      dataset: dim_date
+      name_column: fiscal_year
+      key_columns:
+      - fiscal_year
+    - unique_name: Week Start Date
+      label: Week Start Date
+      dataset: dim_date
+      name_column: week_start_date
+      key_columns:
+      - week_start_date
+level_attributes:
+- unique_name: Year
+  label: Year
+  dataset: dim_date
+  name_column: year
+  key_columns:
+  - year
+  time_unit: year
+- unique_name: Quarter
+  label: Quarter
+  dataset: dim_date
+  name_column: quarter_label
+  key_columns:
+  - year
+  - quarter
+  time_unit: quarter
+- unique_name: Month
+  label: Month
+  dataset: dim_date
+  name_column: year_month
+  key_columns:
+  - year
+  - month
+  time_unit: month
+- unique_name: Day
+  label: Day
+  dataset: dim_date
+  name_column: full_date
+  key_columns:
+  - date_key
+  time_unit: day

@@ -1,0 +1,7 @@
+unique_name: inpatient_discharges_prior_period
+object_type: metric_calc
+label: Inpatient Discharges Prior Period
+description: Inpatient Discharges in the previous period at the same level (prior month at month level, prior quarter at quarter level, prior year at year level).
+expression: ([Date].[Calendar].CurrentMember.PrevMember, [Measures].[inpatient_discharges])
+format: '#,##0'
+folder: Time Intelligence

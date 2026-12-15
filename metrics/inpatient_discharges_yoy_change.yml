@@ -1,0 +1,7 @@
+unique_name: inpatient_discharges_yoy_change
+object_type: metric_calc
+label: Inpatient Discharges Year over Year Change
+description: Inpatient Discharges minus the same period one year earlier.
+expression: '[Measures].[inpatient_discharges] - [Measures].[inpatient_discharges_prior_year]'
+format: '#,##0'
+folder: Time Intelligence

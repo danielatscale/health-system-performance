@@ -1,0 +1,7 @@
+unique_name: outstanding_balance_pop_change
+object_type: metric_calc
+label: Outstanding Balance Period over Period Change
+description: Outstanding Balance minus its prior period (month over month at month level).
+expression: '[Measures].[outstanding_balance] - [Measures].[outstanding_balance_prior_period]'
+format: $#,##0.00
+folder: Time Intelligence

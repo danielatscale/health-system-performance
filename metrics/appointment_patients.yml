@@ -1,0 +1,10 @@
+unique_name: appointment_patients
+object_type: metric
+label: Appointment Patients
+description: Distinct patients with an appointment.
+calculation_method: count distinct
+dataset: fact_appointment
+column: patient_key
+format: '#,##0'
+unrelated_dimensions_handling: empty
+folder: Appointments

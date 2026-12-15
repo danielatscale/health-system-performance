@@ -1,0 +1,7 @@
+unique_name: patient_share_of_payments
+object_type: metric_calc
+label: Patient Share of Payments
+description: Patient payments / all payments.
+expression: '[Measures].[patient_payments] / [Measures].[payments]'
+format: 0.0%
+folder: Revenue Cycle

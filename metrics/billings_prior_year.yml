@@ -1,0 +1,7 @@
+unique_name: billings_prior_year
+object_type: metric_calc
+label: Billings Prior Year
+description: Billings in the same period one year earlier.
+expression: (ParallelPeriod([Date].[Calendar].[Year], 1, [Date].[Calendar].CurrentMember), [Measures].[billings])
+format: $#,##0.00
+folder: Time Intelligence

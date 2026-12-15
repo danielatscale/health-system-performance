@@ -1,0 +1,27 @@
+unique_name: fact_ar_snapshot_monthly
+object_type: dataset
+label: AR Snapshot Monthly
+connection_id: Connection - HEALTH_SYSTEM_PERFORMANCE
+table: fact_ar_snapshot_monthly
+columns:
+- name: snapshot_date_key
+  data_type: int
+- name: facility_key
+  data_type: int
+- name: department_key
+  data_type: int
+- name: payer_key
+  data_type: int
+- name: ending_ar_balance_amount
+  data_type: decimal
+- name: ar_0_30_days_amount
+  data_type: decimal
+- name: ar_31_60_days_amount
+  data_type: decimal
+- name: ar_61_90_days_amount
+  data_type: decimal
+- name: ar_over_90_days_amount
+  data_type: decimal
+- name: open_claim_count
+  data_type: int
+description: 'Month-end accounts receivable: month-end x facility x department x payer. Balances are semi-additive.'

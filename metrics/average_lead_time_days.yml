@@ -1,0 +1,10 @@
+unique_name: average_lead_time_days
+object_type: metric
+label: Average Appointment Lead Time Days
+description: Average days from booking to the scheduled date.
+calculation_method: average
+dataset: fact_appointment
+column: lead_time_days
+format: '#,##0.0'
+unrelated_dimensions_handling: empty
+folder: Appointments

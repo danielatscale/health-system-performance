@@ -1,0 +1,42 @@
+unique_name: fact_care_gap
+object_type: dataset
+label: Care Gaps
+connection_id: Connection - HEALTH_SYSTEM_PERFORMANCE
+table: fact_care_gap
+columns:
+- name: care_gap_id
+  data_type: long
+- name: patient_key
+  data_type: int
+- name: measure_key
+  data_type: int
+- name: pcp_provider_key
+  data_type: int
+- name: facility_key
+  data_type: int
+- name: due_date_key
+  data_type: int
+- name: last_completed_date_key
+  data_type: int
+- name: gap_status
+  data_type: string
+- name: appointment_scheduled_flag
+  data_type: int
+- name: days_until_due
+  data_type: int
+- name: care_gap_count
+  data_type: int
+- name: unscheduled_care_gap_count
+  data_type: int
+  sql: CASE WHEN appointment_scheduled_flag = 0 THEN care_gap_count ELSE 0 END
+- name: unscheduled_patient_key
+  data_type: int
+  sql: CASE WHEN appointment_scheduled_flag = 0 THEN patient_key ELSE NULL END
+- name: appointment_scheduled_label
+  data_type: string
+  sql: CASE WHEN appointment_scheduled_flag = 1 THEN 'Appointment Scheduled' ELSE 'No Appointment' END
+- name: due_window
+  data_type: string
+  sql: CASE WHEN days_until_due < 0 THEN 'Overdue' WHEN days_until_due = 0 THEN 'Due Today' WHEN days_until_due = 1 THEN 'Due Tomorrow' WHEN days_until_due <= 30 THEN 'Due in 2 to 30 Days' WHEN days_until_due
+    <= 90 THEN 'Due in 31 to 90 Days' ELSE 'Due in Over 90 Days' END
+description: 'Patient x care measure due by 2027-02-28, with status and days until due as of 2026-12-15. Default date: due date.'

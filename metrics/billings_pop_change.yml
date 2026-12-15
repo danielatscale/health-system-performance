@@ -1,0 +1,7 @@
+unique_name: billings_pop_change
+object_type: metric_calc
+label: Billings Period over Period Change
+description: Billings minus its prior period (month over month at month level).
+expression: '[Measures].[billings] - [Measures].[billings_prior_period]'
+format: $#,##0.00
+folder: Time Intelligence

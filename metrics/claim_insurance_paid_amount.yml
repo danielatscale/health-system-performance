@@ -1,0 +1,9 @@
+unique_name: claim_insurance_paid_amount
+object_type: metric
+label: Claim Insurance Paid
+calculation_method: sum
+dataset: fact_claim
+column: insurance_paid_amount
+format: $#,##0.00
+unrelated_dimensions_handling: empty
+folder: Claims

@@ -1,0 +1,7 @@
+unique_name: average_daily_census
+object_type: metric_calc
+label: Average Daily Census
+description: 'Occupied bed days / census days: average occupied beds over time.'
+expression: '[Measures].[occupied_bed_days] / [Measures].[census_days]'
+format: '#,##0.0'
+folder: Bed Capacity

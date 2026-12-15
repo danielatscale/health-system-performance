@@ -1,0 +1,7 @@
+unique_name: payments_pop_change_pct
+object_type: metric_calc
+label: Payments Period over Period Change %
+description: Relative change of Payments against the prior period.
+expression: IIF([Measures].[payments_prior_period] = 0 OR IsEmpty([Measures].[payments_prior_period]), NULL, ([Measures].[payments] - [Measures].[payments_prior_period]) / [Measures].[payments_prior_period])
+format: 0.0%
+folder: Time Intelligence

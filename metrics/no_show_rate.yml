@@ -1,0 +1,7 @@
+unique_name: no_show_rate
+object_type: metric_calc
+label: No-Show Rate
+description: No-show appointments / all appointments, by scheduled date.
+expression: '[Measures].[no_show_appointments] / [Measures].[appointments]'
+format: 0.0%
+folder: Appointments

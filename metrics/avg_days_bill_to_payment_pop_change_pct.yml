@@ -1,0 +1,8 @@
+unique_name: avg_days_bill_to_payment_pop_change_pct
+object_type: metric_calc
+label: Average Days Bill to First Payment Period over Period Change %
+description: Relative change of Average Days Bill to First Payment against the prior period.
+expression: IIF([Measures].[avg_days_bill_to_payment_prior_period] = 0 OR IsEmpty([Measures].[avg_days_bill_to_payment_prior_period]), NULL, ([Measures].[avg_days_bill_to_payment] - [Measures].[avg_days_bill_to_payment_prior_period])
+  / [Measures].[avg_days_bill_to_payment_prior_period])
+format: 0.0%
+folder: Time Intelligence

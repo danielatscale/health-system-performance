@@ -1,0 +1,10 @@
+unique_name: patients_with_condition
+object_type: metric
+label: Patients With Condition
+description: Distinct patients on the problem list (patient population). A patient has many conditions.
+calculation_method: count distinct
+dataset: fact_patient_condition
+column: patient_key
+format: '#,##0'
+unrelated_dimensions_handling: empty
+folder: Population

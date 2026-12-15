@@ -1,0 +1,8 @@
+unique_name: cancellation_rate_pop_change_pct
+object_type: metric_calc
+label: Cancellation Rate Period over Period Change %
+description: Relative change of Cancellation Rate against the prior period.
+expression: IIF([Measures].[cancellation_rate_prior_period] = 0 OR IsEmpty([Measures].[cancellation_rate_prior_period]), NULL, ([Measures].[cancellation_rate] - [Measures].[cancellation_rate_prior_period])
+  / [Measures].[cancellation_rate_prior_period])
+format: 0.0%
+folder: Time Intelligence

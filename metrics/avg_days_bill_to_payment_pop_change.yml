@@ -1,0 +1,7 @@
+unique_name: avg_days_bill_to_payment_pop_change
+object_type: metric_calc
+label: Average Days Bill to First Payment Period over Period Change
+description: Average Days Bill to First Payment minus its prior period (month over month at month level).
+expression: '[Measures].[avg_days_bill_to_payment] - [Measures].[avg_days_bill_to_payment_prior_period]'
+format: '#,##0.0'
+folder: Time Intelligence

@@ -1,0 +1,7 @@
+unique_name: average_length_of_stay
+object_type: metric_calc
+label: Average Length of Stay
+description: Inpatient length of stay days / inpatient discharges.
+expression: '[Measures].[inpatient_los_days] / [Measures].[inpatient_discharges]'
+format: '#,##0.0'
+folder: Readmissions and Length of Stay

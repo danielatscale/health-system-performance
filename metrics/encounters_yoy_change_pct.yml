@@ -1,0 +1,7 @@
+unique_name: encounters_yoy_change_pct
+object_type: metric_calc
+label: Encounters Year over Year Change %
+description: Relative change of Encounters against the same period one year earlier.
+expression: IIF([Measures].[encounters_prior_year] = 0 OR IsEmpty([Measures].[encounters_prior_year]), NULL, ([Measures].[encounters] - [Measures].[encounters_prior_year]) / [Measures].[encounters_prior_year])
+format: 0.0%
+folder: Time Intelligence

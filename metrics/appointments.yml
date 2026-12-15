@@ -1,0 +1,10 @@
+unique_name: appointments
+object_type: metric
+label: Appointments
+description: All appointments, by scheduled date.
+calculation_method: sum
+dataset: fact_appointment
+column: appointment_count
+format: '#,##0'
+unrelated_dimensions_handling: empty
+folder: Appointments

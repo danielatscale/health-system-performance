@@ -1,0 +1,7 @@
+unique_name: encounters_ytd
+object_type: metric_calc
+label: Encounters Year to Date
+description: Encounters from the start of the calendar year to the current period.
+expression: Aggregate(PeriodsToDate([Date].[Calendar].[Year], [Date].[Calendar].CurrentMember), [Measures].[encounters])
+format: '#,##0'
+folder: Time Intelligence

@@ -1,0 +1,8 @@
+unique_name: inpatient_discharges_yoy_change_pct
+object_type: metric_calc
+label: Inpatient Discharges Year over Year Change %
+description: Relative change of Inpatient Discharges against the same period one year earlier.
+expression: IIF([Measures].[inpatient_discharges_prior_year] = 0 OR IsEmpty([Measures].[inpatient_discharges_prior_year]), NULL, ([Measures].[inpatient_discharges] - [Measures].[inpatient_discharges_prior_year])
+  / [Measures].[inpatient_discharges_prior_year])
+format: 0.0%
+folder: Time Intelligence

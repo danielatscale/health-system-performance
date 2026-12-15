@@ -1,0 +1,37 @@
+unique_name: Care Measure
+object_type: dimension
+label: Care Measure
+description: Preventive screening or follow-up measure. Measure type > Care measure.
+hierarchies:
+- unique_name: Care Measure Hierarchy
+  label: Measure Type > Care Measure
+  levels:
+  - unique_name: Measure Type
+  - unique_name: Care Measure Name
+    secondary_attributes:
+    - unique_name: Measure Interval Months
+      label: Measure Interval Months
+      dataset: dim_care_measure
+      name_column: interval_months
+      key_columns:
+      - interval_months
+    - unique_name: Measure Description
+      label: Measure Description
+      dataset: dim_care_measure
+      name_column: measure_description
+      key_columns:
+      - measure_description
+level_attributes:
+- unique_name: Measure Type
+  label: Measure Type
+  description: Screening or Follow-up.
+  dataset: dim_care_measure
+  name_column: measure_type
+  key_columns:
+  - measure_type
+- unique_name: Care Measure Name
+  label: Care Measure
+  dataset: dim_care_measure
+  name_column: measure_name
+  key_columns:
+  - measure_key

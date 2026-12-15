@@ -1,0 +1,7 @@
+unique_name: encounters_pop_change
+object_type: metric_calc
+label: Encounters Period over Period Change
+description: Encounters minus its prior period (month over month at month level).
+expression: '[Measures].[encounters] - [Measures].[encounters_prior_period]'
+format: '#,##0'
+folder: Time Intelligence

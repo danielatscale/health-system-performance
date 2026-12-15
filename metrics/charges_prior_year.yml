@@ -1,0 +1,7 @@
+unique_name: charges_prior_year
+object_type: metric_calc
+label: Charges Prior Year
+description: Charges in the same period one year earlier.
+expression: (ParallelPeriod([Date].[Calendar].[Year], 1, [Date].[Calendar].CurrentMember), [Measures].[charges])
+format: $#,##0.00
+folder: Time Intelligence

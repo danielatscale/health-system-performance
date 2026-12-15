@@ -1,0 +1,7 @@
+unique_name: payments_to_billings_ratio_prior_year
+object_type: metric_calc
+label: Payments to Billings Ratio Prior Year
+description: Payments to Billings Ratio in the same period one year earlier.
+expression: (ParallelPeriod([Date].[Calendar].[Year], 1, [Date].[Calendar].CurrentMember), [Measures].[payments_to_billings_ratio])
+format: '0.000'
+folder: Time Intelligence

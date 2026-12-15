@@ -1,0 +1,10 @@
+unique_name: care_gaps
+object_type: metric
+label: Care Gaps
+description: Patient-measure pairs due, by due date.
+calculation_method: sum
+dataset: fact_care_gap
+column: care_gap_count
+format: '#,##0'
+unrelated_dimensions_handling: empty
+folder: Care Gaps

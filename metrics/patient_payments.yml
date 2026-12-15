@@ -1,0 +1,10 @@
+unique_name: patient_payments
+object_type: metric
+label: Patient Payments
+description: Payments from patients, on the payment date.
+calculation_method: sum
+dataset: fact_account_transaction
+column: patient_payment_amount
+format: $#,##0.00
+unrelated_dimensions_handling: empty
+folder: Revenue Cycle

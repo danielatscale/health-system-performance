@@ -1,0 +1,31 @@
+unique_name: Department
+object_type: dimension
+label: Department
+description: Clinical department. Service line > Department, with department type (Inpatient Unit, Emergency, Outpatient Clinic).
+hierarchies:
+- unique_name: Service Line Hierarchy
+  label: Service Line > Department
+  levels:
+  - unique_name: Service Line
+  - unique_name: Department Name
+    secondary_attributes:
+    - unique_name: Department Type
+      label: Department Type
+      description: Inpatient Unit, Emergency or Outpatient Clinic.
+      dataset: dim_department
+      name_column: department_type
+      key_columns:
+      - department_type
+level_attributes:
+- unique_name: Service Line
+  label: Service Line
+  dataset: dim_department
+  name_column: service_line
+  key_columns:
+  - service_line
+- unique_name: Department Name
+  label: Department
+  dataset: dim_department
+  name_column: department_name
+  key_columns:
+  - department_key

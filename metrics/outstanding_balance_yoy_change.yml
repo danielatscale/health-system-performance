@@ -1,0 +1,7 @@
+unique_name: outstanding_balance_yoy_change
+object_type: metric_calc
+label: Outstanding Balance Year over Year Change
+description: Outstanding Balance minus the same period one year earlier.
+expression: '[Measures].[outstanding_balance] - [Measures].[outstanding_balance_prior_year]'
+format: $#,##0.00
+folder: Time Intelligence

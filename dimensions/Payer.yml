@@ -1,0 +1,31 @@
+unique_name: Payer
+object_type: dimension
+label: Payer
+description: Payer. Financial class > Payer type > Payer.
+hierarchies:
+- unique_name: Payer Hierarchy
+  label: Financial Class > Payer Type > Payer
+  levels:
+  - unique_name: Financial Class
+  - unique_name: Payer Type
+  - unique_name: Payer Name
+level_attributes:
+- unique_name: Financial Class
+  label: Financial Class
+  dataset: dim_payer
+  name_column: financial_class
+  key_columns:
+  - financial_class
+- unique_name: Payer Type
+  label: Payer Type
+  dataset: dim_payer
+  name_column: payer_type
+  key_columns:
+  - financial_class
+  - payer_type
+- unique_name: Payer Name
+  label: Payer
+  dataset: dim_payer
+  name_column: payer_name
+  key_columns:
+  - payer_key

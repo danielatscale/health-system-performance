@@ -1,0 +1,8 @@
+unique_name: payments_to_billings_ratio_pop_change_pct
+object_type: metric_calc
+label: Payments to Billings Ratio Period over Period Change %
+description: Relative change of Payments to Billings Ratio against the prior period.
+expression: IIF([Measures].[payments_to_billings_ratio_prior_period] = 0 OR IsEmpty([Measures].[payments_to_billings_ratio_prior_period]), NULL, ([Measures].[payments_to_billings_ratio] - [Measures].[payments_to_billings_ratio_prior_period])
+  / [Measures].[payments_to_billings_ratio_prior_period])
+format: 0.0%
+folder: Time Intelligence

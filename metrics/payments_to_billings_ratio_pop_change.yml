@@ -1,0 +1,7 @@
+unique_name: payments_to_billings_ratio_pop_change
+object_type: metric_calc
+label: Payments to Billings Ratio Period over Period Change
+description: Payments to Billings Ratio minus its prior period (month over month at month level).
+expression: '[Measures].[payments_to_billings_ratio] - [Measures].[payments_to_billings_ratio_prior_period]'
+format: '0.000'
+folder: Time Intelligence

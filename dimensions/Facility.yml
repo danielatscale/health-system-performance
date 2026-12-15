@@ -1,0 +1,48 @@
+unique_name: Facility
+object_type: dimension
+label: Facility
+description: Hospital. Region > Facility.
+hierarchies:
+- unique_name: Facility Hierarchy
+  label: Region > Facility
+  levels:
+  - unique_name: Region
+  - unique_name: Facility Name
+    secondary_attributes:
+    - unique_name: Facility City
+      label: City
+      dataset: dim_facility
+      name_column: city
+      key_columns:
+      - city
+    - unique_name: Facility Type
+      label: Facility Type
+      dataset: dim_facility
+      name_column: facility_type
+      key_columns:
+      - facility_type
+    - unique_name: Facility Staffed Beds
+      label: Facility Staffed Beds (current)
+      dataset: dim_facility
+      name_column: staffed_beds
+      key_columns:
+      - staffed_beds
+    - unique_name: Facility Licensed Beds
+      label: Facility Licensed Beds
+      dataset: dim_facility
+      name_column: licensed_beds
+      key_columns:
+      - licensed_beds
+level_attributes:
+- unique_name: Region
+  label: Region
+  dataset: dim_facility
+  name_column: region
+  key_columns:
+  - region
+- unique_name: Facility Name
+  label: Facility
+  dataset: dim_facility
+  name_column: facility_name
+  key_columns:
+  - facility_key

@@ -1,0 +1,14 @@
+unique_name: available_beds
+object_type: metric
+label: Available Beds
+description: 'Available beds as a count: last value over time. Floored at zero.'
+calculation_method: sum
+dataset: fact_bed_census_daily
+column: available_beds
+format: '#,##0'
+unrelated_dimensions_handling: empty
+folder: Bed Capacity
+semi_additive:
+  position: last
+  relationships:
+  - fact_bed_census_daily_census_date_key

@@ -1,0 +1,7 @@
+unique_name: cancelled_appointments_ytd
+object_type: metric_calc
+label: Appointment Cancellations Year to Date
+description: Appointment Cancellations from the start of the calendar year to the current period.
+expression: Aggregate(PeriodsToDate([Date].[Calendar].[Year], [Date].[Calendar].CurrentMember), [Measures].[cancelled_appointments])
+format: '#,##0'
+folder: Time Intelligence

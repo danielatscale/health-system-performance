@@ -1,0 +1,17 @@
+tables:
+- name: dim_payer
+  schema: HEALTH_SYSTEM_PERFORMANCE
+  row_count: 11
+  declared_primary_key: [payer_key]
+  columns:
+  - name: payer_key
+    type: INTEGER
+    distinct_count: 11
+  - name: payer_name
+    type: VARCHAR
+  - name: payer_type
+    type: VARCHAR
+    distinct_count: 6
+  - name: financial_class
+    type: VARCHAR
+    distinct_count: 3

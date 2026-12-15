@@ -1,0 +1,10 @@
+unique_name: inpatient_discharges
+object_type: metric
+label: Inpatient Discharges
+description: SUM(inpatient_discharge_flag), by discharge date.
+calculation_method: sum
+dataset: fact_encounter_discharge
+column: inpatient_discharge_flag
+format: '#,##0'
+unrelated_dimensions_handling: empty
+folder: Readmissions and Length of Stay

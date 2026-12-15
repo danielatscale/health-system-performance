@@ -1,0 +1,14 @@
+unique_name: occupied_beds
+object_type: metric
+label: Occupied Beds
+description: 'Occupied beds (midnight census) as a count: last value over time.'
+calculation_method: sum
+dataset: fact_bed_census_daily
+column: occupied_beds
+format: '#,##0'
+unrelated_dimensions_handling: empty
+folder: Bed Capacity
+semi_additive:
+  position: last
+  relationships:
+  - fact_bed_census_daily_census_date_key

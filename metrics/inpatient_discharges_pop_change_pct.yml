@@ -1,0 +1,8 @@
+unique_name: inpatient_discharges_pop_change_pct
+object_type: metric_calc
+label: Inpatient Discharges Period over Period Change %
+description: Relative change of Inpatient Discharges against the prior period.
+expression: IIF([Measures].[inpatient_discharges_prior_period] = 0 OR IsEmpty([Measures].[inpatient_discharges_prior_period]), NULL, ([Measures].[inpatient_discharges] - [Measures].[inpatient_discharges_prior_period])
+  / [Measures].[inpatient_discharges_prior_period])
+format: 0.0%
+folder: Time Intelligence

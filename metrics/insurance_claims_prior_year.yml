@@ -1,0 +1,7 @@
+unique_name: insurance_claims_prior_year
+object_type: metric_calc
+label: Insurance Claims Prior Year
+description: Insurance Claims in the same period one year earlier.
+expression: (ParallelPeriod([Date].[Calendar].[Year], 1, [Date].[Calendar].CurrentMember), [Measures].[insurance_claims])
+format: '#,##0'
+folder: Time Intelligence

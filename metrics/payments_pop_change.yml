@@ -1,0 +1,7 @@
+unique_name: payments_pop_change
+object_type: metric_calc
+label: Payments Period over Period Change
+description: Payments minus its prior period (month over month at month level).
+expression: '[Measures].[payments] - [Measures].[payments_prior_period]'
+format: $#,##0.00
+folder: Time Intelligence

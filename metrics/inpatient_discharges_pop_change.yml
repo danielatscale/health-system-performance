@@ -1,0 +1,7 @@
+unique_name: inpatient_discharges_pop_change
+object_type: metric_calc
+label: Inpatient Discharges Period over Period Change
+description: Inpatient Discharges minus its prior period (month over month at month level).
+expression: '[Measures].[inpatient_discharges] - [Measures].[inpatient_discharges_prior_period]'
+format: '#,##0'
+folder: Time Intelligence

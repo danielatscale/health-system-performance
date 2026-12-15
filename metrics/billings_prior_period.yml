@@ -1,0 +1,7 @@
+unique_name: billings_prior_period
+object_type: metric_calc
+label: Billings Prior Period
+description: Billings in the previous period at the same level (prior month at month level, prior quarter at quarter level, prior year at year level).
+expression: ([Date].[Calendar].CurrentMember.PrevMember, [Measures].[billings])
+format: $#,##0.00
+folder: Time Intelligence

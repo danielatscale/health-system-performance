@@ -1,0 +1,29 @@
+unique_name: Transaction Attributes
+object_type: dimension
+label: Transaction
+description: Attributes of a ledger transaction.
+is_degenerate: true
+hierarchies:
+- unique_name: Transaction Type Hierarchy
+  label: Transaction Type
+  levels:
+  - unique_name: Transaction Type
+- unique_name: Payment Source Hierarchy
+  label: Payment Source
+  levels:
+  - unique_name: Payment Source
+level_attributes:
+- unique_name: Transaction Type
+  label: Transaction Type
+  description: Charge, Claim Billed, Insurance or Patient Payment, Contractual Adjustment, Write-off.
+  dataset: fact_account_transaction
+  name_column: transaction_type
+  key_columns:
+  - transaction_type
+- unique_name: Payment Source
+  label: Payment Source
+  description: Insurer or Patient for payments; 'Not a Payment' otherwise.
+  dataset: fact_account_transaction
+  name_column: payment_source
+  key_columns:
+  - payment_source

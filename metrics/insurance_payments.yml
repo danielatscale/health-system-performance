@@ -1,0 +1,10 @@
+unique_name: insurance_payments
+object_type: metric
+label: Insurance Payments
+description: Payments from insurers, on the payment date.
+calculation_method: sum
+dataset: fact_account_transaction
+column: insurance_payment_amount
+format: $#,##0.00
+unrelated_dimensions_handling: empty
+folder: Revenue Cycle

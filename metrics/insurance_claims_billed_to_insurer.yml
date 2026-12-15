@@ -1,0 +1,10 @@
+unique_name: insurance_claims_billed_to_insurer
+object_type: metric
+label: Insurance Claim Count (Claims)
+description: Claims billed to an insurer, from the claim table, by service date.
+calculation_method: sum
+dataset: fact_claim
+column: insurance_claim_flag
+format: '#,##0'
+unrelated_dimensions_handling: empty
+folder: Claims

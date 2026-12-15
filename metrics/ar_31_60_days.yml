@@ -1,0 +1,14 @@
+unique_name: ar_31_60_days
+object_type: metric
+label: AR 31-60 Days
+description: AR aged 31-60 days, last snapshot.
+calculation_method: sum
+dataset: fact_ar_snapshot_monthly
+column: ar_31_60_days_amount
+format: $#,##0.00
+unrelated_dimensions_handling: empty
+folder: Accounts Receivable
+semi_additive:
+  position: last
+  relationships:
+  - fact_ar_snapshot_monthly_snapshot_date_key

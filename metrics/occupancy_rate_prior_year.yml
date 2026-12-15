@@ -1,0 +1,7 @@
+unique_name: occupancy_rate_prior_year
+object_type: metric_calc
+label: Occupancy Rate Prior Year
+description: Occupancy Rate in the same period one year earlier.
+expression: (ParallelPeriod([Date].[Calendar].[Year], 1, [Date].[Calendar].CurrentMember), [Measures].[occupancy_rate])
+format: 0.0%
+folder: Time Intelligence

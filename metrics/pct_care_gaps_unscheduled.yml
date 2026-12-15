@@ -1,0 +1,6 @@
+unique_name: pct_care_gaps_unscheduled
+object_type: metric_calc
+label: '% Care Gaps Without Appointment'
+expression: '[Measures].[care_gaps_unscheduled] / [Measures].[care_gaps]'
+format: 0.0%
+folder: Care Gaps

@@ -1,0 +1,7 @@
+unique_name: insurance_claims_pop_change
+object_type: metric_calc
+label: Insurance Claims Period over Period Change
+description: Insurance Claims minus its prior period (month over month at month level).
+expression: '[Measures].[insurance_claims] - [Measures].[insurance_claims_prior_period]'
+format: '#,##0'
+folder: Time Intelligence

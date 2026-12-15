@@ -1,0 +1,8 @@
+unique_name: payments_to_billings_ratio_yoy_change_pct
+object_type: metric_calc
+label: Payments to Billings Ratio Year over Year Change %
+description: Relative change of Payments to Billings Ratio against the same period one year earlier.
+expression: IIF([Measures].[payments_to_billings_ratio_prior_year] = 0 OR IsEmpty([Measures].[payments_to_billings_ratio_prior_year]), NULL, ([Measures].[payments_to_billings_ratio] - [Measures].[payments_to_billings_ratio_prior_year])
+  / [Measures].[payments_to_billings_ratio_prior_year])
+format: 0.0%
+folder: Time Intelligence

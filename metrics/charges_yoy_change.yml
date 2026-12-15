@@ -1,0 +1,7 @@
+unique_name: charges_yoy_change
+object_type: metric_calc
+label: Charges Year over Year Change
+description: Charges minus the same period one year earlier.
+expression: '[Measures].[charges] - [Measures].[charges_prior_year]'
+format: $#,##0.00
+folder: Time Intelligence

@@ -1,0 +1,8 @@
+unique_name: avg_days_bill_to_payment_yoy_change_pct
+object_type: metric_calc
+label: Average Days Bill to First Payment Year over Year Change %
+description: Relative change of Average Days Bill to First Payment against the same period one year earlier.
+expression: IIF([Measures].[avg_days_bill_to_payment_prior_year] = 0 OR IsEmpty([Measures].[avg_days_bill_to_payment_prior_year]), NULL, ([Measures].[avg_days_bill_to_payment] - [Measures].[avg_days_bill_to_payment_prior_year])
+  / [Measures].[avg_days_bill_to_payment_prior_year])
+format: 0.0%
+folder: Time Intelligence

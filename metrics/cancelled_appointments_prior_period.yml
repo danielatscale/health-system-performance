@@ -1,0 +1,7 @@
+unique_name: cancelled_appointments_prior_period
+object_type: metric_calc
+label: Appointment Cancellations Prior Period
+description: Appointment Cancellations in the previous period at the same level (prior month at month level, prior quarter at quarter level, prior year at year level).
+expression: ([Date].[Calendar].CurrentMember.PrevMember, [Measures].[cancelled_appointments])
+format: '#,##0'
+folder: Time Intelligence

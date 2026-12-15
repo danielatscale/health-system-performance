@@ -1,0 +1,8 @@
+unique_name: cancelled_appointments_pop_change_pct
+object_type: metric_calc
+label: Appointment Cancellations Period over Period Change %
+description: Relative change of Appointment Cancellations against the prior period.
+expression: IIF([Measures].[cancelled_appointments_prior_period] = 0 OR IsEmpty([Measures].[cancelled_appointments_prior_period]), NULL, ([Measures].[cancelled_appointments] - [Measures].[cancelled_appointments_prior_period])
+  / [Measures].[cancelled_appointments_prior_period])
+format: 0.0%
+folder: Time Intelligence

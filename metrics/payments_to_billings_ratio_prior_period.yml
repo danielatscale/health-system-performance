@@ -1,0 +1,7 @@
+unique_name: payments_to_billings_ratio_prior_period
+object_type: metric_calc
+label: Payments to Billings Ratio Prior Period
+description: Payments to Billings Ratio in the previous period at the same level (prior month at month level, prior quarter at quarter level, prior year at year level).
+expression: ([Date].[Calendar].CurrentMember.PrevMember, [Measures].[payments_to_billings_ratio])
+format: '0.000'
+folder: Time Intelligence

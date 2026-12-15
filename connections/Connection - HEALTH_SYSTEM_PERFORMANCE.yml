@@ -1,0 +1,6 @@
+unique_name: Connection - HEALTH_SYSTEM_PERFORMANCE
+object_type: connection
+label: Connection - HEALTH_SYSTEM_PERFORMANCE
+as_connection: IRIS
+database: default
+schema: HEALTH_SYSTEM_PERFORMANCE

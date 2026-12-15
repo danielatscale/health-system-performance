@@ -1,0 +1,10 @@
+unique_name: no_show_appointments
+object_type: metric
+label: No-Show Appointments
+description: No-show appointments, by scheduled date.
+calculation_method: sum
+dataset: fact_appointment
+column: no_show_flag
+format: '#,##0'
+unrelated_dimensions_handling: empty
+folder: Appointments

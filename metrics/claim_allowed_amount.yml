@@ -1,0 +1,9 @@
+unique_name: claim_allowed_amount
+object_type: metric
+label: Claim Allowed Amount
+calculation_method: sum
+dataset: fact_claim
+column: allowed_amount
+format: $#,##0.00
+unrelated_dimensions_handling: empty
+folder: Claims

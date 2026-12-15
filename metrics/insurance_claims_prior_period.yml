@@ -1,0 +1,7 @@
+unique_name: insurance_claims_prior_period
+object_type: metric_calc
+label: Insurance Claims Prior Period
+description: Insurance Claims in the previous period at the same level (prior month at month level, prior quarter at quarter level, prior year at year level).
+expression: ([Date].[Calendar].CurrentMember.PrevMember, [Measures].[insurance_claims])
+format: '#,##0'
+folder: Time Intelligence
