@@ -1,0 +1,10 @@
+unique_name: claims
+object_type: metric
+label: Claims
+description: "Claims: one per billable encounter, by service date."
+calculation_method: sum
+dataset: fact_claim
+column: claim_count
+folder: Revenue Cycle - Claims
+unrelated_dimensions_handling: empty
+format: "#,##0"

@@ -1,0 +1,11 @@
+unique_name: care_gaps
+object_type: metric
+label: Care Gaps Due
+description: Patient-measure pairs due for screening or follow-up by 2027-02-28 (status as of 2026-12-15). Use the Date (due
+  date) to pick the next day or month.
+calculation_method: sum
+dataset: fact_care_gap
+column: care_gap_count
+folder: Population Health - Care Gaps
+unrelated_dimensions_handling: empty
+format: "#,##0"

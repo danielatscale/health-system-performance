@@ -1,0 +1,8 @@
+unique_name: payments_to_billings_ratio_pop_pct_change
+object_type: metric_calc
+label: "Payments to Billings Ratio PoP % Change"
+description: Relative change of Payments to Billings Ratio against the prior period.
+expression: "IIF(IsEmpty([Measures].[payments_to_billings_ratio_prior_period]) OR [Measures].[payments_to_billings_ratio_prior_period]\
+  \ = 0, NULL, ([Measures].[payments_to_billings_ratio] - [Measures].[payments_to_billings_ratio_prior_period]) / [Measures].[payments_to_billings_ratio_prior_period])"
+folder: Revenue Cycle - Ledger
+format: percent

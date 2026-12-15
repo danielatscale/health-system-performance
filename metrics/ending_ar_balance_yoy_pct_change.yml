@@ -1,0 +1,8 @@
+unique_name: ending_ar_balance_yoy_pct_change
+object_type: metric_calc
+label: "Outstanding Balance (Ending AR) YoY % Change"
+description: Relative change of Outstanding Balance (Ending AR) against the same period one year earlier.
+expression: "IIF(IsEmpty([Measures].[ending_ar_balance_prior_year]) OR [Measures].[ending_ar_balance_prior_year] = 0, NULL,\
+  \ ([Measures].[ending_ar_balance] - [Measures].[ending_ar_balance_prior_year]) / [Measures].[ending_ar_balance_prior_year])"
+folder: Revenue Cycle - Accounts Receivable
+format: percent

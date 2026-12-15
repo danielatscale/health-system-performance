@@ -1,0 +1,10 @@
+unique_name: charges
+object_type: metric
+label: Charges
+description: "Gross charges on the service date: SUM(charge_amount) on the ledger (transaction type Charge)."
+calculation_method: sum
+dataset: fact_account_transaction
+column: charge_amount
+folder: Revenue Cycle - Ledger
+unrelated_dimensions_handling: empty
+format: "$#,##0.00"

@@ -1,0 +1,10 @@
+unique_name: claim_contractual_adjustment
+object_type: metric
+label: Claim Contractual Adjustments
+description: Contractual adjustments of the claims.
+calculation_method: sum
+dataset: fact_claim
+column: contractual_adjustment_amount
+folder: Revenue Cycle - Claims
+unrelated_dimensions_handling: empty
+format: "$#,##0.00"

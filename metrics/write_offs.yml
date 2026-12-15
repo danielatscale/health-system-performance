@@ -1,0 +1,10 @@
+unique_name: write_offs
+object_type: metric
+label: Write-Offs
+description: Write-offs on the posting date.
+calculation_method: sum
+dataset: fact_account_transaction
+column: writeoff_amount
+folder: Revenue Cycle - Ledger
+unrelated_dimensions_handling: empty
+format: "$#,##0.00"

@@ -1,0 +1,7 @@
+unique_name: gross_collection_ratio
+object_type: metric_calc
+label: Gross Collection Ratio
+description: Payments / charges in the same period.
+expression: "IIF(IsEmpty([Measures].[charges]) OR [Measures].[charges] = 0, NULL, [Measures].[payments] / [Measures].[charges])"
+folder: Revenue Cycle - Ledger
+format: percent

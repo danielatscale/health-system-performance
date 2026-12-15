@@ -1,0 +1,7 @@
+unique_name: billings_ytd
+object_type: metric_calc
+label: Billings YTD
+description: Billings year to date (calendar year = fiscal year).
+expression: "Aggregate(PeriodsToDate([Date].[Calendar].[Year], [Date].[Calendar].CurrentMember), [Measures].[billings])"
+folder: Revenue Cycle - Ledger
+format: "$#,##0.00"

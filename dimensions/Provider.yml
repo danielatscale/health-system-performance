@@ -1,0 +1,55 @@
+unique_name: Provider
+object_type: dimension
+label: Provider
+description: Clinician. Role-played as attending (encounters), billing (claims, ledger), scheduled (appointments) and primary
+  care provider (care gaps).
+hierarchies:
+- unique_name: Specialty Hierarchy
+  label: Specialty Hierarchy
+  levels:
+  - unique_name: Specialty
+  - unique_name: Provider
+    secondary_attributes:
+    - unique_name: NPI
+      label: NPI
+      dataset: dim_provider
+      name_column: npi
+      key_columns:
+      - npi
+    - unique_name: Provider Type
+      label: Provider Type
+      dataset: dim_provider
+      name_column: provider_type
+      key_columns:
+      - provider_type
+    - unique_name: Provider Primary Facility
+      label: Provider Primary Facility
+      dataset: dim_provider
+      name_column: primary_facility_name
+      key_columns:
+      - primary_facility_name
+    - unique_name: Provider Primary Department
+      label: Provider Primary Department
+      dataset: dim_provider
+      name_column: primary_department_name
+      key_columns:
+      - primary_department_name
+    - unique_name: Provider Hire Date
+      label: Provider Hire Date
+      dataset: dim_provider
+      name_column: hire_date
+      key_columns:
+      - hire_date
+level_attributes:
+- unique_name: Specialty
+  label: Specialty
+  dataset: dim_provider
+  key_columns:
+  - specialty
+  name_column: specialty
+- unique_name: Provider
+  label: Provider
+  dataset: dim_provider
+  key_columns:
+  - provider_key
+  name_column: provider_name

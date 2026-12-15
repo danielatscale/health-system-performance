@@ -1,0 +1,11 @@
+unique_name: claim_outstanding_balance
+object_type: metric
+label: Claim Current Outstanding Balance
+description: Current balance still open on each claim (as of 2026-12-14). Adds over claims; for the balance at a date use
+  Ending AR Balance.
+calculation_method: sum
+dataset: fact_claim
+column: outstanding_balance_amount
+folder: Revenue Cycle - Claims
+unrelated_dimensions_handling: empty
+format: "$#,##0.00"

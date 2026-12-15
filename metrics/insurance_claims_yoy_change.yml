@@ -1,0 +1,7 @@
+unique_name: insurance_claims_yoy_change
+object_type: metric_calc
+label: Insurance Claims YoY Change
+description: Insurance Claims less its prior-year value (year over year).
+expression: "IIF(IsEmpty([Measures].[insurance_claims_prior_year]), NULL, [Measures].[insurance_claims] - [Measures].[insurance_claims_prior_year])"
+folder: Revenue Cycle - Ledger
+format: "#,##0"

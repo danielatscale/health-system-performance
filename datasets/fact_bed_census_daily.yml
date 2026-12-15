@@ -1,0 +1,22 @@
+unique_name: fact_bed_census_daily
+object_type: dataset
+label: fact_bed_census_daily
+connection_id: Connection - HEALTH_SYSTEM_PERFORMANCE
+table: fact_bed_census_daily
+columns:
+  - name: census_date_key
+    data_type: int
+  - name: facility_key
+    data_type: int
+  - name: department_key
+    data_type: int
+  - name: staffed_beds
+    data_type: int
+  - name: occupied_beds
+    data_type: int
+  - name: available_beds
+    data_type: int
+  - name: admissions_count
+    data_type: int
+  - name: discharges_count
+    data_type: int

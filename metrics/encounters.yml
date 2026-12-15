@@ -1,0 +1,10 @@
+unique_name: encounters
+object_type: metric
+label: Encounters
+description: "Number of encounters: inpatient stays, emergency room visits and outpatient visits by appointment."
+calculation_method: sum
+dataset: fact_encounter
+column: encounter_count
+folder: Clinical Quality
+unrelated_dimensions_handling: empty
+format: "#,##0"

@@ -1,0 +1,7 @@
+unique_name: denial_rate_prior_year
+object_type: metric_calc
+label: Denial Rate Prior Year
+description: Denial Rate in the same period one year earlier (Date Calendar hierarchy).
+expression: "([Measures].[denial_rate], ParallelPeriod([Date].[Calendar].[Year], 1, [Date].[Calendar].CurrentMember))"
+folder: Revenue Cycle - Claims
+format: percent

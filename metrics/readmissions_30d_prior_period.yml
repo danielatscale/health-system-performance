@@ -1,0 +1,8 @@
+unique_name: readmissions_30d_prior_period
+object_type: metric_calc
+label: 30-Day Readmissions Prior Period
+description: "30-Day Readmissions in the previous period at the level of the Date Calendar hierarchy in the query: prior month\
+  \ at month, prior quarter at quarter, prior year at year."
+expression: "([Measures].[readmissions_30d], [Date].[Calendar].CurrentMember.PrevMember)"
+folder: Clinical Quality
+format: "#,##0"

@@ -1,0 +1,45 @@
+tables:
+- name: fact_encounter
+  schema: HEALTH_SYSTEM_PERFORMANCE
+  row_count: 500030
+  declared_primary_key: [encounter_id]
+  columns:
+  - name: encounter_id
+    type: BIGINT
+  - name: patient_key
+    type: INTEGER
+  - name: facility_key
+    type: INTEGER
+    distinct_count: 5
+  - name: department_key
+    type: INTEGER
+  - name: attending_provider_key
+    type: INTEGER
+  - name: primary_diagnosis_key
+    type: INTEGER
+    distinct_count: 52
+  - name: payer_key
+    type: INTEGER
+  - name: admit_date_key
+    type: INTEGER
+    distinct_count: 1079
+  - name: discharge_date_key
+    type: INTEGER
+  - name: encounter_class
+    type: VARCHAR
+    distinct_count: 3
+  - name: arrival_type
+    type: VARCHAR
+    distinct_count: 6
+  - name: discharge_disposition
+    type: VARCHAR
+  - name: appointment_id
+    type: BIGINT
+  - name: length_of_stay_days
+    type: INTEGER
+  - name: inpatient_discharge_flag
+    type: INTEGER
+  - name: readmitted_within_30d_flag
+    type: INTEGER
+  - name: is_readmission_flag
+    type: INTEGER

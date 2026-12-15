@@ -1,0 +1,33 @@
+tables:
+- name: dim_patient
+  schema: HEALTH_SYSTEM_PERFORMANCE
+  row_count: 160000
+  declared_primary_key: [patient_key]
+  columns:
+  - name: patient_key
+    type: INTEGER
+    distinct_count: 160000
+  - name: mrn
+    type: VARCHAR
+  - name: patient_name
+    type: VARCHAR
+  - name: birth_date
+    type: DATE
+  - name: age_years
+    type: INTEGER
+    distinct_count: 96
+  - name: age_band
+    type: VARCHAR
+    distinct_count: 5
+  - name: sex
+    type: VARCHAR
+    distinct_count: 2
+  - name: smoking_status
+    type: VARCHAR
+    distinct_count: 3
+  - name: home_region
+    type: VARCHAR
+  - name: home_city
+    type: VARCHAR
+  - name: primary_coverage_type
+    type: VARCHAR

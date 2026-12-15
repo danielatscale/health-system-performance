@@ -1,0 +1,7 @@
+unique_name: denial_rate_pop_change
+object_type: metric_calc
+label: Denial Rate PoP Change
+description: Denial Rate less its prior-period value (month over month at month level).
+expression: "IIF(IsEmpty([Measures].[denial_rate_prior_period]), NULL, [Measures].[denial_rate] - [Measures].[denial_rate_prior_period])"
+folder: Revenue Cycle - Claims
+format: percent

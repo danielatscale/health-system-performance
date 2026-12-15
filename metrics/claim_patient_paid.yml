@@ -1,0 +1,10 @@
+unique_name: claim_patient_paid
+object_type: metric
+label: Claim Patient Paid
+description: Amount paid by the patient on the claims.
+calculation_method: sum
+dataset: fact_claim
+column: patient_paid_amount
+folder: Revenue Cycle - Claims
+unrelated_dimensions_handling: empty
+format: "$#,##0.00"

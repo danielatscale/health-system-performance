@@ -1,0 +1,7 @@
+unique_name: ending_ar_balance_pop_change
+object_type: metric_calc
+label: Outstanding Balance (Ending AR) PoP Change
+description: Outstanding Balance (Ending AR) less its prior-period value (month over month at month level).
+expression: "IIF(IsEmpty([Measures].[ending_ar_balance_prior_period]), NULL, [Measures].[ending_ar_balance] - [Measures].[ending_ar_balance_prior_period])"
+folder: Revenue Cycle - Accounts Receivable
+format: "$#,##0.00"

@@ -1,0 +1,30 @@
+unique_name: Payer
+object_type: dimension
+label: Payer
+description: Payer (insurer or self-pay patient).
+hierarchies:
+- unique_name: Payer Hierarchy
+  label: Payer Hierarchy
+  levels:
+  - unique_name: Financial Class
+  - unique_name: Payer Type
+  - unique_name: Payer
+level_attributes:
+- unique_name: Financial Class
+  label: Financial Class
+  dataset: dim_payer
+  key_columns:
+  - financial_class
+  name_column: financial_class
+- unique_name: Payer Type
+  label: Payer Type
+  dataset: dim_payer
+  key_columns:
+  - payer_type
+  name_column: payer_type
+- unique_name: Payer
+  label: Payer
+  dataset: dim_payer
+  key_columns:
+  - payer_key
+  name_column: payer_name

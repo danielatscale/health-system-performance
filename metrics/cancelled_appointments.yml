@@ -1,0 +1,10 @@
+unique_name: cancelled_appointments
+object_type: metric
+label: Appointment Cancellations
+description: "Cancelled appointments: SUM(cancelled_flag), by scheduled date. No-shows are not cancellations."
+calculation_method: sum
+dataset: fact_appointment
+column: cancelled_flag
+folder: Capacity Planning
+unrelated_dimensions_handling: empty
+format: "#,##0"

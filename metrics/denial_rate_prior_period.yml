@@ -1,0 +1,8 @@
+unique_name: denial_rate_prior_period
+object_type: metric_calc
+label: Denial Rate Prior Period
+description: "Denial Rate in the previous period at the level of the Date Calendar hierarchy in the query: prior month at\
+  \ month, prior quarter at quarter, prior year at year."
+expression: "([Measures].[denial_rate], [Date].[Calendar].CurrentMember.PrevMember)"
+folder: Revenue Cycle - Claims
+format: percent

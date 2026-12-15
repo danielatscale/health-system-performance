@@ -1,0 +1,8 @@
+unique_name: avg_days_service_to_bill_prior_period
+object_type: metric_calc
+label: Average Days Service to Bill Prior Period
+description: "Average Days Service to Bill in the previous period at the level of the Date Calendar hierarchy in the query:\
+  \ prior month at month, prior quarter at quarter, prior year at year."
+expression: "([Measures].[avg_days_service_to_bill], [Date].[Calendar].CurrentMember.PrevMember)"
+folder: Revenue Cycle - Claims
+format: "#,##0.0"

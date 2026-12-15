@@ -1,0 +1,51 @@
+unique_name: Facility
+object_type: dimension
+label: Facility
+description: Hospital of the health system (five hospitals with emergency departments and outpatient clinics).
+hierarchies:
+- unique_name: Facility Hierarchy
+  label: Facility Hierarchy
+  levels:
+  - unique_name: Region
+  - unique_name: Facility
+    secondary_attributes:
+    - unique_name: Facility City
+      label: Facility City
+      dataset: dim_facility
+      name_column: city
+      key_columns:
+      - city
+    - unique_name: Facility Type
+      label: Facility Type
+      dataset: dim_facility
+      name_column: facility_type
+      key_columns:
+      - facility_type
+    - unique_name: Facility Staffed Bed Capacity
+      label: Facility Staffed Bed Capacity
+      description: Staffed bed capacity of the hospital (attribute, not a measure).
+      dataset: dim_facility
+      name_column: staffed_beds
+      key_columns:
+      - staffed_beds
+    - unique_name: Facility Licensed Beds
+      label: Facility Licensed Beds
+      description: Licensed beds of the hospital (attribute, not a measure).
+      dataset: dim_facility
+      name_column: licensed_beds
+      key_columns:
+      - licensed_beds
+level_attributes:
+- unique_name: Region
+  label: Region
+  dataset: dim_facility
+  key_columns:
+  - region
+  name_column: region
+- unique_name: Facility
+  label: Facility
+  description: Hospital.
+  dataset: dim_facility
+  key_columns:
+  - facility_key
+  name_column: facility_name

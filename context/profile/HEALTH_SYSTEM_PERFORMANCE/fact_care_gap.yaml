@@ -1,0 +1,34 @@
+tables:
+- name: fact_care_gap
+  schema: HEALTH_SYSTEM_PERFORMANCE
+  row_count: 83981
+  declared_primary_key: [care_gap_id]
+  columns:
+  - name: care_gap_id
+    type: BIGINT
+  - name: patient_key
+    type: INTEGER
+    distinct_count: 61039
+  - name: measure_key
+    type: INTEGER
+    distinct_count: 9
+  - name: pcp_provider_key
+    type: INTEGER
+  - name: facility_key
+    type: INTEGER
+    distinct_count: 5
+  - name: due_date_key
+    type: INTEGER
+    distinct_count: 316
+  - name: last_completed_date_key
+    type: INTEGER
+  - name: gap_status
+    type: VARCHAR
+    distinct_count: 3
+  - name: appointment_scheduled_flag
+    type: INTEGER
+    distinct_count: 2
+  - name: days_until_due
+    type: INTEGER
+  - name: care_gap_count
+    type: INTEGER

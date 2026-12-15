@@ -1,0 +1,10 @@
+unique_name: appointments
+object_type: metric
+label: Appointments
+description: All outpatient appointments, past or booked for the future, by scheduled date.
+calculation_method: sum
+dataset: fact_appointment
+column: appointment_count
+folder: Capacity Planning
+unrelated_dimensions_handling: empty
+format: "#,##0"

@@ -1,0 +1,8 @@
+unique_name: avg_days_service_to_bill_yoy_change
+object_type: metric_calc
+label: Average Days Service to Bill YoY Change
+description: Average Days Service to Bill less its prior-year value (year over year).
+expression: "IIF(IsEmpty([Measures].[avg_days_service_to_bill_prior_year]), NULL, [Measures].[avg_days_service_to_bill] -\
+  \ [Measures].[avg_days_service_to_bill_prior_year])"
+folder: Revenue Cycle - Claims
+format: "#,##0.0"

@@ -1,0 +1,8 @@
+unique_name: ending_ar_balance_pop_pct_change
+object_type: metric_calc
+label: "Outstanding Balance (Ending AR) PoP % Change"
+description: Relative change of Outstanding Balance (Ending AR) against the prior period.
+expression: "IIF(IsEmpty([Measures].[ending_ar_balance_prior_period]) OR [Measures].[ending_ar_balance_prior_period] = 0,\
+  \ NULL, ([Measures].[ending_ar_balance] - [Measures].[ending_ar_balance_prior_period]) / [Measures].[ending_ar_balance_prior_period])"
+folder: Revenue Cycle - Accounts Receivable
+format: percent

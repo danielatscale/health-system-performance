@@ -1,0 +1,8 @@
+unique_name: inpatient_discharges_prior_period
+object_type: metric_calc
+label: Inpatient Discharges Prior Period
+description: "Inpatient Discharges in the previous period at the level of the Date Calendar hierarchy in the query: prior\
+  \ month at month, prior quarter at quarter, prior year at year."
+expression: "([Measures].[inpatient_discharges], [Date].[Calendar].CurrentMember.PrevMember)"
+folder: Clinical Quality
+format: "#,##0"

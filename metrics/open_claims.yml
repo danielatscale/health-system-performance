@@ -1,0 +1,14 @@
+unique_name: open_claims
+object_type: metric
+label: Open Claims
+description: "Open claims at month end. Semi-additive: last snapshot."
+calculation_method: sum
+dataset: fact_ar_snapshot_monthly
+column: open_claim_count
+folder: Revenue Cycle - Accounts Receivable
+unrelated_dimensions_handling: empty
+format: "#,##0"
+semi_additive:
+  position: last
+  relationships:
+  - fact_ar_snapshot_monthly_date

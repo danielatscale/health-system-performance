@@ -1,0 +1,10 @@
+unique_name: available_bed_days
+object_type: metric
+label: Available Bed Days
+description: Available bed days (additive form). Available beds are floored at zero.
+calculation_method: sum
+dataset: fact_bed_census_daily
+column: available_beds
+folder: Capacity Planning
+unrelated_dimensions_handling: empty
+format: "#,##0"

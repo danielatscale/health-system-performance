@@ -1,0 +1,8 @@
+unique_name: charges_prior_period
+object_type: metric_calc
+label: Charges Prior Period
+description: "Charges in the previous period at the level of the Date Calendar hierarchy in the query: prior month at month,\
+  \ prior quarter at quarter, prior year at year."
+expression: "([Measures].[charges], [Date].[Calendar].CurrentMember.PrevMember)"
+folder: Revenue Cycle - Ledger
+format: "$#,##0.00"

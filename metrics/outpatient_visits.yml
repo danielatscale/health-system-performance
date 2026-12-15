@@ -1,0 +1,10 @@
+unique_name: outpatient_visits
+object_type: metric
+label: Outpatient Visits
+description: Encounters of class Outpatient (visits by appointment).
+calculation_method: sum
+dataset: fact_encounter
+column: outpatient_visit_flag
+folder: Clinical Quality
+unrelated_dimensions_handling: empty
+format: "#,##0"

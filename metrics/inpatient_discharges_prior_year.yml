@@ -1,0 +1,7 @@
+unique_name: inpatient_discharges_prior_year
+object_type: metric_calc
+label: Inpatient Discharges Prior Year
+description: Inpatient Discharges in the same period one year earlier (Date Calendar hierarchy).
+expression: "([Measures].[inpatient_discharges], ParallelPeriod([Date].[Calendar].[Year], 1, [Date].[Calendar].CurrentMember))"
+folder: Clinical Quality
+format: "#,##0"

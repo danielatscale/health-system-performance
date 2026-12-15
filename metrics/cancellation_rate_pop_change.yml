@@ -1,0 +1,7 @@
+unique_name: cancellation_rate_pop_change
+object_type: metric_calc
+label: Cancellation Rate PoP Change
+description: Cancellation Rate less its prior-period value (month over month at month level).
+expression: "IIF(IsEmpty([Measures].[cancellation_rate_prior_period]), NULL, [Measures].[cancellation_rate] - [Measures].[cancellation_rate_prior_period])"
+folder: Capacity Planning
+format: percent

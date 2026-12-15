@@ -1,0 +1,7 @@
+unique_name: billings_pop_change
+object_type: metric_calc
+label: Billings PoP Change
+description: Billings less its prior-period value (month over month at month level).
+expression: "IIF(IsEmpty([Measures].[billings_prior_period]), NULL, [Measures].[billings] - [Measures].[billings_prior_period])"
+folder: Revenue Cycle - Ledger
+format: "$#,##0.00"

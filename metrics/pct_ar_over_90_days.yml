@@ -1,0 +1,8 @@
+unique_name: pct_ar_over_90_days
+object_type: metric_calc
+label: "% AR Over 90 Days"
+description: AR over 90 days / ending AR balance, at the last snapshot of the period.
+expression: "IIF(IsEmpty([Measures].[ending_ar_balance]) OR [Measures].[ending_ar_balance] = 0, NULL, [Measures].[ar_over_90_days]\
+  \ / [Measures].[ending_ar_balance])"
+folder: Revenue Cycle - Accounts Receivable
+format: percent

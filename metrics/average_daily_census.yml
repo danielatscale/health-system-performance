@@ -1,0 +1,8 @@
+unique_name: average_daily_census
+object_type: metric_calc
+label: Average Daily Census
+description: "Average occupied beds per day: occupied bed days / census days."
+expression: "IIF(IsEmpty([Measures].[census_days]) OR [Measures].[census_days] = 0, NULL, [Measures].[occupied_bed_days] /\
+  \ [Measures].[census_days])"
+folder: Capacity Planning
+format: "#,##0.0"

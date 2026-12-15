@@ -1,0 +1,9 @@
+unique_name: readmission_rate
+object_type: metric_calc
+label: 30-Day Readmission Rate
+description: "30-day readmission rate: SUM(readmitted_within_30d_flag) / SUM(inpatient_discharge_flag) on inpatient encounters,\
+  \ by discharge date (the default Date of encounters). Sum first, then divide; never add rates."
+expression: "IIF(IsEmpty([Measures].[inpatient_discharges]) OR [Measures].[inpatient_discharges] = 0, NULL, [Measures].[readmissions_30d]\
+  \ / [Measures].[inpatient_discharges])"
+folder: Clinical Quality
+format: percent

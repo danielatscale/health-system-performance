@@ -1,0 +1,8 @@
+unique_name: charges_pop_pct_change
+object_type: metric_calc
+label: "Charges PoP % Change"
+description: Relative change of Charges against the prior period.
+expression: "IIF(IsEmpty([Measures].[charges_prior_period]) OR [Measures].[charges_prior_period] = 0, NULL, ([Measures].[charges]\
+  \ - [Measures].[charges_prior_period]) / [Measures].[charges_prior_period])"
+folder: Revenue Cycle - Ledger
+format: percent

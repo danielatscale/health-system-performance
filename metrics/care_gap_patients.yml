@@ -1,0 +1,10 @@
+unique_name: care_gap_patients
+object_type: metric
+label: Patients Due for Care
+description: Distinct patients due for screening or follow-up.
+calculation_method: count distinct
+dataset: fact_care_gap
+column: patient_key
+folder: Population Health - Care Gaps
+unrelated_dimensions_handling: empty
+format: "#,##0"

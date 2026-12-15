@@ -1,0 +1,8 @@
+unique_name: avg_days_service_to_bill_yoy_pct_change
+object_type: metric_calc
+label: "Average Days Service to Bill YoY % Change"
+description: Relative change of Average Days Service to Bill against the same period one year earlier.
+expression: "IIF(IsEmpty([Measures].[avg_days_service_to_bill_prior_year]) OR [Measures].[avg_days_service_to_bill_prior_year]\
+  \ = 0, NULL, ([Measures].[avg_days_service_to_bill] - [Measures].[avg_days_service_to_bill_prior_year]) / [Measures].[avg_days_service_to_bill_prior_year])"
+folder: Revenue Cycle - Claims
+format: percent

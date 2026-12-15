@@ -1,0 +1,10 @@
+unique_name: claim_writeoff
+object_type: metric
+label: Claim Write-Offs
+description: Amount written off on the claims.
+calculation_method: sum
+dataset: fact_claim
+column: writeoff_amount
+folder: Revenue Cycle - Claims
+unrelated_dimensions_handling: empty
+format: "$#,##0.00"

@@ -1,0 +1,8 @@
+unique_name: denial_rate
+object_type: metric_calc
+label: Denial Rate
+description: "Denied claims / claims billed to an insurer: SUM(denied_flag) / SUM(insurance_claim_flag)."
+expression: "IIF(IsEmpty([Measures].[insurance_claims_billed]) OR [Measures].[insurance_claims_billed] = 0, NULL, [Measures].[denied_claims]\
+  \ / [Measures].[insurance_claims_billed])"
+folder: Revenue Cycle - Claims
+format: percent

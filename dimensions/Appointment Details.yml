@@ -1,0 +1,40 @@
+unique_name: Appointment Details
+object_type: dimension
+label: Appointment Details
+description: Attributes of an outpatient appointment.
+is_degenerate: true
+hierarchies:
+- unique_name: Appointment Status
+  label: Appointment Status
+  levels:
+  - unique_name: Appointment Status
+- unique_name: Cancellation Reason
+  label: Cancellation Reason
+  levels:
+  - unique_name: Cancellation Reason
+- unique_name: Visit Type
+  label: Visit Type
+  levels:
+  - unique_name: Visit Type
+level_attributes:
+- unique_name: Appointment Status
+  label: Appointment Status
+  description: Completed, Cancelled, No-Show or Scheduled. No-shows are not cancellations.
+  dataset: fact_appointment
+  key_columns:
+  - appointment_status
+  name_column: appointment_status
+- unique_name: Cancellation Reason
+  label: Cancellation Reason
+  description: Reason for a cancelled appointment.
+  dataset: fact_appointment
+  key_columns:
+  - cancellation_reason
+  name_column: cancellation_reason
+- unique_name: Visit Type
+  label: Visit Type
+  description: Type of visit.
+  dataset: fact_appointment
+  key_columns:
+  - visit_type
+  name_column: visit_type

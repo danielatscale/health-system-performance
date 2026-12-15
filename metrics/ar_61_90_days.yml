@@ -1,0 +1,14 @@
+unique_name: ar_61_90_days
+object_type: metric
+label: AR 61-90 Days
+description: "Outstanding balance aged 61 to 90 days. Semi-additive: last snapshot."
+calculation_method: sum
+dataset: fact_ar_snapshot_monthly
+column: ar_61_90_days_amount
+folder: Revenue Cycle - Accounts Receivable
+unrelated_dimensions_handling: empty
+format: "$#,##0.00"
+semi_additive:
+  position: last
+  relationships:
+  - fact_ar_snapshot_monthly_date

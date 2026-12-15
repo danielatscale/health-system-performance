@@ -1,0 +1,10 @@
+unique_name: transaction_amount
+object_type: metric
+label: Transaction Amount
+description: Signed amount of the ledger transactions.
+calculation_method: sum
+dataset: fact_account_transaction
+column: transaction_amount
+folder: Revenue Cycle - Ledger
+unrelated_dimensions_handling: empty
+format: "$#,##0.00"

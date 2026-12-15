@@ -1,0 +1,7 @@
+unique_name: charges_pop_change
+object_type: metric_calc
+label: Charges PoP Change
+description: Charges less its prior-period value (month over month at month level).
+expression: "IIF(IsEmpty([Measures].[charges_prior_period]), NULL, [Measures].[charges] - [Measures].[charges_prior_period])"
+folder: Revenue Cycle - Ledger
+format: "$#,##0.00"

@@ -1,0 +1,10 @@
+unique_name: no_show_appointments
+object_type: metric
+label: No-Show Appointments
+description: "Appointments where the patient did not come: SUM(no_show_flag). Not cancellations."
+calculation_method: sum
+dataset: fact_appointment
+column: no_show_flag
+folder: Capacity Planning
+unrelated_dimensions_handling: empty
+format: "#,##0"

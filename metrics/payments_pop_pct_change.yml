@@ -1,0 +1,8 @@
+unique_name: payments_pop_pct_change
+object_type: metric_calc
+label: "Payments PoP % Change"
+description: Relative change of Payments against the prior period.
+expression: "IIF(IsEmpty([Measures].[payments_prior_period]) OR [Measures].[payments_prior_period] = 0, NULL, ([Measures].[payments]\
+  \ - [Measures].[payments_prior_period]) / [Measures].[payments_prior_period])"
+folder: Revenue Cycle - Ledger
+format: percent

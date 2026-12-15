@@ -1,0 +1,18 @@
+unique_name: Claim Details
+object_type: dimension
+label: Claim Details
+description: Attributes of a claim.
+is_degenerate: true
+hierarchies:
+- unique_name: Claim Status
+  label: Claim Status
+  levels:
+  - unique_name: Claim Status
+level_attributes:
+- unique_name: Claim Status
+  label: Claim Status
+  description: Status of the claim life cycle.
+  dataset: fact_claim
+  key_columns:
+  - claim_status
+  name_column: claim_status

@@ -1,0 +1,52 @@
+unique_name: fact_account_transaction
+object_type: dataset
+label: fact_account_transaction
+connection_id: Connection - HEALTH_SYSTEM_PERFORMANCE
+table: fact_account_transaction
+columns:
+- name: transaction_id
+  data_type: long
+- name: claim_id
+  data_type: long
+- name: encounter_id
+  data_type: long
+- name: patient_key
+  data_type: int
+- name: facility_key
+  data_type: int
+- name: department_key
+  data_type: int
+- name: provider_key
+  data_type: int
+- name: payer_key
+  data_type: int
+- name: posting_date_key
+  data_type: int
+- name: transaction_type
+  data_type: string
+- name: payment_source
+  data_type: string
+- name: transaction_amount
+  data_type: decimal
+- name: charge_amount
+  data_type: decimal
+- name: billed_amount
+  data_type: decimal
+- name: insurance_payment_amount
+  data_type: decimal
+- name: patient_payment_amount
+  data_type: decimal
+- name: contractual_adjustment_amount
+  data_type: decimal
+- name: writeoff_amount
+  data_type: decimal
+- name: ar_impact_amount
+  data_type: decimal
+- name: insurance_claim_count
+  data_type: int
+- name: payment_amount
+  data_type: decimal
+  sql: insurance_payment_amount + patient_payment_amount
+- name: transaction_count
+  data_type: int
+  sql: '1'

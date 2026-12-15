@@ -1,0 +1,7 @@
+unique_name: billings_yoy_change
+object_type: metric_calc
+label: Billings YoY Change
+description: Billings less its prior-year value (year over year).
+expression: "IIF(IsEmpty([Measures].[billings_prior_year]), NULL, [Measures].[billings] - [Measures].[billings_prior_year])"
+folder: Revenue Cycle - Ledger
+format: "$#,##0.00"

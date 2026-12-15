@@ -1,0 +1,10 @@
+unique_name: billings
+object_type: metric
+label: Billings
+description: "Amount of claims billed, on the bill date: SUM(billed_amount) on the ledger (transaction type Claim Billed)."
+calculation_method: sum
+dataset: fact_account_transaction
+column: billed_amount
+folder: Revenue Cycle - Ledger
+unrelated_dimensions_handling: empty
+format: "$#,##0.00"

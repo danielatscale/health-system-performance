@@ -1,0 +1,7 @@
+unique_name: insurance_claims_ytd
+object_type: metric_calc
+label: Insurance Claims YTD
+description: Insurance Claims year to date (calendar year = fiscal year).
+expression: "Aggregate(PeriodsToDate([Date].[Calendar].[Year], [Date].[Calendar].CurrentMember), [Measures].[insurance_claims])"
+folder: Revenue Cycle - Ledger
+format: "#,##0"

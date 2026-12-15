@@ -1,0 +1,10 @@
+unique_name: contractual_adjustments
+object_type: metric
+label: Contractual Adjustments
+description: Contractual adjustments on the posting date.
+calculation_method: sum
+dataset: fact_account_transaction
+column: contractual_adjustment_amount
+folder: Revenue Cycle - Ledger
+unrelated_dimensions_handling: empty
+format: "$#,##0.00"

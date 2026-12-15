@@ -1,0 +1,18 @@
+tables:
+- name: dim_care_measure
+  schema: HEALTH_SYSTEM_PERFORMANCE
+  row_count: 9
+  declared_primary_key: [measure_key]
+  columns:
+  - name: measure_key
+    type: INTEGER
+    distinct_count: 9
+  - name: measure_name
+    type: VARCHAR
+  - name: measure_type
+    type: VARCHAR
+    distinct_count: 2
+  - name: interval_months
+    type: INTEGER
+  - name: measure_description
+    type: VARCHAR

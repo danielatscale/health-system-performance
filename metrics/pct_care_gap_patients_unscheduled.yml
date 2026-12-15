@@ -1,0 +1,8 @@
+unique_name: pct_care_gap_patients_unscheduled
+object_type: metric_calc
+label: "% Patients Due Without Appointment"
+description: Distinct patients due without an appointment / distinct patients due.
+expression: "IIF(IsEmpty([Measures].[care_gap_patients]) OR [Measures].[care_gap_patients] = 0, NULL, [Measures].[care_gap_patients_unscheduled]\
+  \ / [Measures].[care_gap_patients])"
+folder: Population Health - Care Gaps
+format: percent

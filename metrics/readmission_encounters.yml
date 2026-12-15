@@ -1,0 +1,10 @@
+unique_name: readmission_encounters
+object_type: metric
+label: Readmission Encounters
+description: Inpatient admissions that are themselves a readmission within 30 days of a prior discharge.
+calculation_method: sum
+dataset: fact_encounter
+column: is_readmission_flag
+folder: Clinical Quality
+unrelated_dimensions_handling: empty
+format: "#,##0"

@@ -1,0 +1,22 @@
+tables:
+- name: dim_facility
+  schema: HEALTH_SYSTEM_PERFORMANCE
+  row_count: 5
+  declared_primary_key: [facility_key]
+  columns:
+  - name: facility_key
+    type: INTEGER
+    distinct_count: 5
+  - name: facility_name
+    type: VARCHAR
+  - name: region
+    type: VARCHAR
+    distinct_count: 5
+  - name: city
+    type: VARCHAR
+  - name: facility_type
+    type: VARCHAR
+  - name: staffed_beds
+    type: INTEGER
+  - name: licensed_beds
+    type: INTEGER

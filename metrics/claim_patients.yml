@@ -1,0 +1,10 @@
+unique_name: claim_patients
+object_type: metric
+label: Claim Patients
+description: Distinct patients with a claim.
+calculation_method: count distinct
+dataset: fact_claim
+column: patient_key
+folder: Revenue Cycle - Claims
+unrelated_dimensions_handling: empty
+format: "#,##0"

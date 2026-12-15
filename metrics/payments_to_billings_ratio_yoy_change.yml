@@ -1,0 +1,8 @@
+unique_name: payments_to_billings_ratio_yoy_change
+object_type: metric_calc
+label: Payments to Billings Ratio YoY Change
+description: Payments to Billings Ratio less its prior-year value (year over year).
+expression: "IIF(IsEmpty([Measures].[payments_to_billings_ratio_prior_year]), NULL, [Measures].[payments_to_billings_ratio]\
+  \ - [Measures].[payments_to_billings_ratio_prior_year])"
+folder: Revenue Cycle - Ledger
+format: "#,##0.000"

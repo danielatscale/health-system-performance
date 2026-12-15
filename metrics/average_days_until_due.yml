@@ -1,0 +1,10 @@
+unique_name: average_days_until_due
+object_type: metric
+label: Average Days Until Due
+description: Average days from 2026-12-15 to the due date. An average, never summed.
+calculation_method: average
+dataset: fact_care_gap
+column: days_until_due
+folder: Population Health - Care Gaps
+unrelated_dimensions_handling: empty
+format: "#,##0.0"

@@ -1,0 +1,7 @@
+unique_name: payments_pop_change
+object_type: metric_calc
+label: Payments PoP Change
+description: Payments less its prior-period value (month over month at month level).
+expression: "IIF(IsEmpty([Measures].[payments_prior_period]), NULL, [Measures].[payments] - [Measures].[payments_prior_period])"
+folder: Revenue Cycle - Ledger
+format: "$#,##0.00"

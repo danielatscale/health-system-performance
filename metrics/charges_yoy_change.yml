@@ -1,0 +1,7 @@
+unique_name: charges_yoy_change
+object_type: metric_calc
+label: Charges YoY Change
+description: Charges less its prior-year value (year over year).
+expression: "IIF(IsEmpty([Measures].[charges_prior_year]), NULL, [Measures].[charges] - [Measures].[charges_prior_year])"
+folder: Revenue Cycle - Ledger
+format: "$#,##0.00"

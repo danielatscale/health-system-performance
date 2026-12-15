@@ -1,0 +1,7 @@
+unique_name: inpatient_discharges_pop_change
+object_type: metric_calc
+label: Inpatient Discharges PoP Change
+description: Inpatient Discharges less its prior-period value (month over month at month level).
+expression: "IIF(IsEmpty([Measures].[inpatient_discharges_prior_period]), NULL, [Measures].[inpatient_discharges] - [Measures].[inpatient_discharges_prior_period])"
+folder: Clinical Quality
+format: "#,##0"

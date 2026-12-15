@@ -1,0 +1,7 @@
+unique_name: readmissions_30d_prior_year
+object_type: metric_calc
+label: 30-Day Readmissions Prior Year
+description: 30-Day Readmissions in the same period one year earlier (Date Calendar hierarchy).
+expression: "([Measures].[readmissions_30d], ParallelPeriod([Date].[Calendar].[Year], 1, [Date].[Calendar].CurrentMember))"
+folder: Clinical Quality
+format: "#,##0"

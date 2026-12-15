@@ -1,0 +1,10 @@
+unique_name: completed_appointments
+object_type: metric
+label: Completed Appointments
+description: "Completed appointments: SUM(completed_flag)."
+calculation_method: sum
+dataset: fact_appointment
+column: completed_flag
+folder: Capacity Planning
+unrelated_dimensions_handling: empty
+format: "#,##0"

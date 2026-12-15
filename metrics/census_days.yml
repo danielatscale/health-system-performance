@@ -1,0 +1,10 @@
+unique_name: census_days
+object_type: metric
+label: Census Days
+description: Number of distinct census days in the period.
+calculation_method: count distinct
+dataset: fact_bed_census_daily
+column: census_date_key
+folder: Capacity Planning
+unrelated_dimensions_handling: empty
+format: "#,##0"

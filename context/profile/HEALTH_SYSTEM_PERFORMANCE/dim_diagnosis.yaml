@@ -1,0 +1,19 @@
+tables:
+- name: dim_diagnosis
+  schema: HEALTH_SYSTEM_PERFORMANCE
+  row_count: 52
+  declared_primary_key: [diagnosis_key]
+  columns:
+  - name: diagnosis_key
+    type: INTEGER
+    distinct_count: 52
+  - name: icd10_code
+    type: VARCHAR
+    distinct_count: 52
+  - name: diagnosis_description
+    type: VARCHAR
+  - name: diagnosis_category
+    type: VARCHAR
+    distinct_count: 14
+  - name: chronic_condition_flag
+    type: INTEGER

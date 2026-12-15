@@ -1,0 +1,7 @@
+unique_name: readmissions_30d_ytd
+object_type: metric_calc
+label: 30-Day Readmissions YTD
+description: 30-Day Readmissions year to date (calendar year = fiscal year).
+expression: "Aggregate(PeriodsToDate([Date].[Calendar].[Year], [Date].[Calendar].CurrentMember), [Measures].[readmissions_30d])"
+folder: Clinical Quality
+format: "#,##0"

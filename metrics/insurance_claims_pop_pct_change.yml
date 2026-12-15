@@ -1,0 +1,8 @@
+unique_name: insurance_claims_pop_pct_change
+object_type: metric_calc
+label: "Insurance Claims PoP % Change"
+description: Relative change of Insurance Claims against the prior period.
+expression: "IIF(IsEmpty([Measures].[insurance_claims_prior_period]) OR [Measures].[insurance_claims_prior_period] = 0, NULL,\
+  \ ([Measures].[insurance_claims] - [Measures].[insurance_claims_prior_period]) / [Measures].[insurance_claims_prior_period])"
+folder: Revenue Cycle - Ledger
+format: percent

@@ -1,0 +1,7 @@
+unique_name: readmission_rate_pop_change
+object_type: metric_calc
+label: 30-Day Readmission Rate PoP Change
+description: 30-Day Readmission Rate less its prior-period value (month over month at month level).
+expression: "IIF(IsEmpty([Measures].[readmission_rate_prior_period]), NULL, [Measures].[readmission_rate] - [Measures].[readmission_rate_prior_period])"
+folder: Clinical Quality
+format: percent

@@ -1,0 +1,10 @@
+unique_name: census_discharges
+object_type: metric
+label: Unit Discharges (Census)
+description: Discharges from inpatient units counted in the daily census.
+calculation_method: sum
+dataset: fact_bed_census_daily
+column: discharges_count
+folder: Capacity Planning
+unrelated_dimensions_handling: empty
+format: "#,##0"

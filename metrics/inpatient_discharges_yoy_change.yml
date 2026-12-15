@@ -1,0 +1,7 @@
+unique_name: inpatient_discharges_yoy_change
+object_type: metric_calc
+label: Inpatient Discharges YoY Change
+description: Inpatient Discharges less its prior-year value (year over year).
+expression: "IIF(IsEmpty([Measures].[inpatient_discharges_prior_year]), NULL, [Measures].[inpatient_discharges] - [Measures].[inpatient_discharges_prior_year])"
+folder: Clinical Quality
+format: "#,##0"

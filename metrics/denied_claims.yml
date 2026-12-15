@@ -1,0 +1,10 @@
+unique_name: denied_claims
+object_type: metric
+label: Denied Claims
+description: "Denied claims: SUM(denied_flag)."
+calculation_method: sum
+dataset: fact_claim
+column: denied_flag
+folder: Revenue Cycle - Claims
+unrelated_dimensions_handling: empty
+format: "#,##0"

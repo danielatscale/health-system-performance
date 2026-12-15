@@ -1,0 +1,10 @@
+unique_name: ledger_transactions
+object_type: metric
+label: Ledger Transactions
+description: Number of ledger transactions.
+calculation_method: sum
+dataset: fact_account_transaction
+column: transaction_count
+folder: Revenue Cycle - Ledger
+unrelated_dimensions_handling: empty
+format: "#,##0"

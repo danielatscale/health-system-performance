@@ -1,0 +1,7 @@
+unique_name: occupancy_rate_pop_change
+object_type: metric_calc
+label: Occupancy Rate PoP Change
+description: Occupancy Rate less its prior-period value (month over month at month level).
+expression: "IIF(IsEmpty([Measures].[occupancy_rate_prior_period]), NULL, [Measures].[occupancy_rate] - [Measures].[occupancy_rate_prior_period])"
+folder: Capacity Planning
+format: percent

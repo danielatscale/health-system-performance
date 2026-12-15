@@ -1,0 +1,10 @@
+unique_name: insurance_claims
+object_type: metric
+label: Insurance Claims
+description: "Claims billed to an insurer: SUM(insurance_claim_count) on the ledger."
+calculation_method: sum
+dataset: fact_account_transaction
+column: insurance_claim_count
+folder: Revenue Cycle - Ledger
+unrelated_dimensions_handling: empty
+format: "#,##0"

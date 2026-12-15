@@ -1,0 +1,7 @@
+unique_name: payments_to_billings_ratio
+object_type: metric_calc
+label: Payments to Billings Ratio
+description: Payments / billings in the same period.
+expression: "IIF(IsEmpty([Measures].[billings]) OR [Measures].[billings] = 0, NULL, [Measures].[payments] / [Measures].[billings])"
+folder: Revenue Cycle - Ledger
+format: "#,##0.000"

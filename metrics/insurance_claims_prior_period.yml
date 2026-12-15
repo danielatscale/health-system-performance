@@ -1,0 +1,8 @@
+unique_name: insurance_claims_prior_period
+object_type: metric_calc
+label: Insurance Claims Prior Period
+description: "Insurance Claims in the previous period at the level of the Date Calendar hierarchy in the query: prior month\
+  \ at month, prior quarter at quarter, prior year at year."
+expression: "([Measures].[insurance_claims], [Date].[Calendar].CurrentMember.PrevMember)"
+folder: Revenue Cycle - Ledger
+format: "#,##0"

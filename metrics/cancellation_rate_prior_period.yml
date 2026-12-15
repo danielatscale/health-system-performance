@@ -1,0 +1,8 @@
+unique_name: cancellation_rate_prior_period
+object_type: metric_calc
+label: Cancellation Rate Prior Period
+description: "Cancellation Rate in the previous period at the level of the Date Calendar hierarchy in the query: prior month\
+  \ at month, prior quarter at quarter, prior year at year."
+expression: "([Measures].[cancellation_rate], [Date].[Calendar].CurrentMember.PrevMember)"
+folder: Capacity Planning
+format: percent

@@ -1,0 +1,90 @@
+unique_name: Patient
+object_type: dimension
+label: Patient
+description: "Patient. Count patients as distinct patients: a patient has many encounters, conditions and care gaps."
+hierarchies:
+- unique_name: Age Band Hierarchy
+  label: Age Band Hierarchy
+  levels:
+  - unique_name: Age Band
+  - unique_name: Patient
+    secondary_attributes:
+    - unique_name: MRN
+      label: MRN
+      description: Medical record number.
+      dataset: dim_patient
+      name_column: mrn
+      key_columns:
+      - mrn
+    - unique_name: Birth Date
+      label: Birth Date
+      dataset: dim_patient
+      name_column: birth_date
+      key_columns:
+      - birth_date
+    - unique_name: Age (Years)
+      label: Age (Years)
+      description: Age in years as of 2026-12-15.
+      dataset: dim_patient
+      name_column: age_years
+      key_columns:
+      - age_years
+    - unique_name: Sex
+      label: Sex
+      dataset: dim_patient
+      name_column: sex
+      key_columns:
+      - sex
+    - unique_name: Smoking Status
+      label: Smoking Status
+      description: Never Smoker, Former Smoker or Current Smoker.
+      dataset: dim_patient
+      name_column: smoking_status
+      key_columns:
+      - smoking_status
+    - unique_name: Smoker Group
+      label: Smoker Group
+      description: "Does not smoke = smoking status is not 'Current Smoker': never and former smokers are both Non-Smoker."
+      dataset: dim_patient
+      name_column: smoker_group
+      key_columns:
+      - smoker_group
+    - unique_name: Age 65 or Over
+      label: Age 65 or Over
+      description: Yes when the patient is 65 or older (age bands 65-79 and 80+).
+      dataset: dim_patient
+      name_column: age_65_or_over
+      key_columns:
+      - age_65_or_over
+    - unique_name: Home Region
+      label: Home Region
+      dataset: dim_patient
+      name_column: home_region
+      key_columns:
+      - home_region
+    - unique_name: Home City
+      label: Home City
+      dataset: dim_patient
+      name_column: home_city
+      key_columns:
+      - home_city
+    - unique_name: Primary Coverage Type
+      label: Primary Coverage Type
+      dataset: dim_patient
+      name_column: primary_coverage_type
+      key_columns:
+      - primary_coverage_type
+level_attributes:
+- unique_name: Age Band
+  label: Age Band
+  description: 0-17, 18-44, 45-64, 65-79, 80+.
+  dataset: dim_patient
+  key_columns:
+  - age_band
+  name_column: age_band
+- unique_name: Patient
+  label: Patient
+  dataset: dim_patient
+  key_columns:
+  - patient_key
+  name_column: patient_name

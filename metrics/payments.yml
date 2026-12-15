@@ -1,0 +1,10 @@
+unique_name: payments
+object_type: metric
+label: Payments
+description: Insurance payments + patient payments on the payment date. Break down by Payment Source (Insurer or Patient).
+calculation_method: sum
+dataset: fact_account_transaction
+column: payment_amount
+folder: Revenue Cycle - Ledger
+unrelated_dimensions_handling: empty
+format: "$#,##0.00"

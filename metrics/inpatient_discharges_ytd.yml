@@ -1,0 +1,7 @@
+unique_name: inpatient_discharges_ytd
+object_type: metric_calc
+label: Inpatient Discharges YTD
+description: Inpatient Discharges year to date (calendar year = fiscal year).
+expression: "Aggregate(PeriodsToDate([Date].[Calendar].[Year], [Date].[Calendar].CurrentMember), [Measures].[inpatient_discharges])"
+folder: Clinical Quality
+format: "#,##0"

@@ -1,0 +1,8 @@
+unique_name: denial_rate_yoy_pct_change
+object_type: metric_calc
+label: "Denial Rate YoY % Change"
+description: Relative change of Denial Rate against the same period one year earlier.
+expression: "IIF(IsEmpty([Measures].[denial_rate_prior_year]) OR [Measures].[denial_rate_prior_year] = 0, NULL, ([Measures].[denial_rate]\
+  \ - [Measures].[denial_rate_prior_year]) / [Measures].[denial_rate_prior_year])"
+folder: Revenue Cycle - Claims
+format: percent

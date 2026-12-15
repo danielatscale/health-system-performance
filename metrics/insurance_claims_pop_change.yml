@@ -1,0 +1,7 @@
+unique_name: insurance_claims_pop_change
+object_type: metric_calc
+label: Insurance Claims PoP Change
+description: Insurance Claims less its prior-period value (month over month at month level).
+expression: "IIF(IsEmpty([Measures].[insurance_claims_prior_period]), NULL, [Measures].[insurance_claims] - [Measures].[insurance_claims_prior_period])"
+folder: Revenue Cycle - Ledger
+format: "#,##0"

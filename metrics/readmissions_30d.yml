@@ -1,0 +1,11 @@
+unique_name: readmissions_30d
+object_type: metric
+label: 30-Day Readmissions
+description: "Inpatient discharges followed by another inpatient admission of the same patient within 30 days: SUM(readmitted_within_30d_flag),\
+  \ by discharge date."
+calculation_method: sum
+dataset: fact_encounter
+column: readmitted_within_30d_flag
+folder: Clinical Quality
+unrelated_dimensions_handling: empty
+format: "#,##0"

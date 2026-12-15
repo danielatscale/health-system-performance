@@ -1,0 +1,11 @@
+unique_name: net_ar_change
+object_type: metric
+label: Net AR Change
+description: "Change in accounts receivable: charges less payments, contractual adjustments and write-offs. Its running sum\
+  \ equals the outstanding balance."
+calculation_method: sum
+dataset: fact_account_transaction
+column: ar_impact_amount
+folder: Revenue Cycle - Ledger
+unrelated_dimensions_handling: empty
+format: "$#,##0.00"

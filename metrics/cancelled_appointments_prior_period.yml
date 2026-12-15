@@ -1,0 +1,8 @@
+unique_name: cancelled_appointments_prior_period
+object_type: metric_calc
+label: Appointment Cancellations Prior Period
+description: "Appointment Cancellations in the previous period at the level of the Date Calendar hierarchy in the query: prior\
+  \ month at month, prior quarter at quarter, prior year at year."
+expression: "([Measures].[cancelled_appointments], [Date].[Calendar].CurrentMember.PrevMember)"
+folder: Capacity Planning
+format: "#,##0"

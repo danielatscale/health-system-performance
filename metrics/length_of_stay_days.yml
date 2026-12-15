@@ -1,0 +1,10 @@
+unique_name: length_of_stay_days
+object_type: metric
+label: Length of Stay Days
+description: Total length of stay in days (additive total; use Average Length of Stay for the average).
+calculation_method: sum
+dataset: fact_encounter
+column: length_of_stay_days
+folder: Clinical Quality
+unrelated_dimensions_handling: empty
+format: "#,##0"

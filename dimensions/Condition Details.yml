@@ -1,0 +1,18 @@
+unique_name: Condition Details
+object_type: dimension
+label: Condition Details
+description: Attributes of a problem-list condition.
+is_degenerate: true
+hierarchies:
+- unique_name: Condition Status
+  label: Condition Status
+  levels:
+  - unique_name: Condition Status
+level_attributes:
+- unique_name: Condition Status
+  label: Condition Status
+  description: Active or Resolved.
+  dataset: fact_patient_condition
+  key_columns:
+  - condition_status
+  name_column: condition_status

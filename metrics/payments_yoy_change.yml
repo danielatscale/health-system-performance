@@ -1,0 +1,7 @@
+unique_name: payments_yoy_change
+object_type: metric_calc
+label: Payments YoY Change
+description: Payments less its prior-year value (year over year).
+expression: "IIF(IsEmpty([Measures].[payments_prior_year]), NULL, [Measures].[payments] - [Measures].[payments_prior_year])"
+folder: Revenue Cycle - Ledger
+format: "$#,##0.00"

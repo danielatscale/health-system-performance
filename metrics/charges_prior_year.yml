@@ -1,0 +1,7 @@
+unique_name: charges_prior_year
+object_type: metric_calc
+label: Charges Prior Year
+description: Charges in the same period one year earlier (Date Calendar hierarchy).
+expression: "([Measures].[charges], ParallelPeriod([Date].[Calendar].[Year], 1, [Date].[Calendar].CurrentMember))"
+folder: Revenue Cycle - Ledger
+format: "$#,##0.00"

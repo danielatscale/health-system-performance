@@ -1,0 +1,10 @@
+unique_name: census_admissions
+object_type: metric
+label: Unit Admissions (Census)
+description: Admissions to inpatient units counted in the daily census.
+calculation_method: sum
+dataset: fact_bed_census_daily
+column: admissions_count
+folder: Capacity Planning
+unrelated_dimensions_handling: empty
+format: "#,##0"

@@ -1,0 +1,10 @@
+unique_name: care_gaps_scheduled
+object_type: metric
+label: Care Gaps With Appointment
+description: Care gaps with an appointment booked.
+calculation_method: sum
+dataset: fact_care_gap
+column: appointment_scheduled_flag
+folder: Population Health - Care Gaps
+unrelated_dimensions_handling: empty
+format: "#,##0"

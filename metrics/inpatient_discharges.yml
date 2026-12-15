@@ -1,0 +1,10 @@
+unique_name: inpatient_discharges
+object_type: metric
+label: Inpatient Discharges
+description: "Inpatient discharges: SUM(inpatient_discharge_flag), by discharge date. Denominator of the readmission rate."
+calculation_method: sum
+dataset: fact_encounter
+column: inpatient_discharge_flag
+folder: Clinical Quality
+unrelated_dimensions_handling: empty
+format: "#,##0"

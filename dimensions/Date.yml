@@ -1,0 +1,122 @@
+unique_name: Date
+object_type: dimension
+label: Date
+description: "Calendar date, 2024-01-01 to 2027-02-28. Fiscal year = calendar year. As-of date 2026-12-15: last month = November\
+  \ 2026, last quarter = Q3 2026. December 2026 is a partial month (days 1 to 14)."
+type: time
+hierarchies:
+- unique_name: Calendar
+  label: Calendar
+  levels:
+  - unique_name: Year
+  - unique_name: Quarter
+  - unique_name: Month
+  - unique_name: Day
+    secondary_attributes:
+    - unique_name: Full Date
+      label: Full Date
+      dataset: dim_date
+      name_column: full_date
+      key_columns:
+      - full_date
+    - unique_name: Day Name
+      label: Day Name
+      dataset: dim_date
+      name_column: day_name
+      key_columns:
+      - day_name
+    - unique_name: Day of Week
+      label: Day of Week
+      dataset: dim_date
+      name_column: day_of_week
+      key_columns:
+      - day_of_week
+    - unique_name: Weekend Flag
+      label: Weekend Flag
+      description: 1 on Saturday and Sunday.
+      dataset: dim_date
+      name_column: is_weekend_flag
+      key_columns:
+      - is_weekend_flag
+    - unique_name: Month End Flag
+      label: Month End Flag
+      description: 1 on the last day of the month.
+      dataset: dim_date
+      name_column: is_month_end_flag
+      key_columns:
+      - is_month_end_flag
+    - unique_name: Week Start Date
+      label: Week Start Date
+      dataset: dim_date
+      name_column: week_start_date
+      key_columns:
+      - week_start_date
+    - unique_name: Month Name
+      label: Month Name
+      dataset: dim_date
+      name_column: month_name
+      key_columns:
+      - month_name
+    - unique_name: Month Number
+      label: Month Number
+      dataset: dim_date
+      name_column: month
+      key_columns:
+      - month
+    - unique_name: Quarter Number
+      label: Quarter Number
+      dataset: dim_date
+      name_column: quarter
+      key_columns:
+      - quarter
+    - unique_name: Month Start Date
+      label: Month Start Date
+      dataset: dim_date
+      name_column: month_start_date
+      key_columns:
+      - month_start_date
+    - unique_name: Month End Date
+      label: Month End Date
+      dataset: dim_date
+      name_column: month_end_date
+      key_columns:
+      - month_end_date
+    - unique_name: Fiscal Year
+      label: Fiscal Year
+      description: Fiscal year = calendar year.
+      dataset: dim_date
+      name_column: fiscal_year
+      key_columns:
+      - fiscal_year
+level_attributes:
+- unique_name: Year
+  label: Year
+  dataset: dim_date
+  key_columns:
+  - year
+  name_column: year
+  time_unit: year
+- unique_name: Quarter
+  label: Quarter
+  description: Calendar quarter, for example 2026-Q3.
+  dataset: dim_date
+  key_columns:
+  - quarter_label
+  name_column: quarter_label
+  time_unit: quarter
+- unique_name: Month
+  label: Month
+  description: Calendar month, for example 2026-11.
+  dataset: dim_date
+  key_columns:
+  - year_month
+  name_column: year_month
+  time_unit: month
+- unique_name: Day
+  label: Day
+  description: Calendar day.
+  dataset: dim_date
+  key_columns:
+  - date_key
+  name_column: full_date
+  time_unit: day

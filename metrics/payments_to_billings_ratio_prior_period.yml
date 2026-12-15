@@ -1,0 +1,8 @@
+unique_name: payments_to_billings_ratio_prior_period
+object_type: metric_calc
+label: Payments to Billings Ratio Prior Period
+description: "Payments to Billings Ratio in the previous period at the level of the Date Calendar hierarchy in the query:\
+  \ prior month at month, prior quarter at quarter, prior year at year."
+expression: "([Measures].[payments_to_billings_ratio], [Date].[Calendar].CurrentMember.PrevMember)"
+folder: Revenue Cycle - Ledger
+format: "#,##0.000"

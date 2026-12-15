@@ -1,0 +1,9 @@
+unique_name: occupancy_rate
+object_type: metric_calc
+label: Occupancy Rate
+description: "Occupied bed days / staffed bed days: SUM(occupied_beds) / SUM(staffed_beds) on the census. Sum first, then\
+  \ divide. Can pass 100% on surge days."
+expression: "IIF(IsEmpty([Measures].[staffed_bed_days]) OR [Measures].[staffed_bed_days] = 0, NULL, [Measures].[occupied_bed_days]\
+  \ / [Measures].[staffed_bed_days])"
+folder: Capacity Planning
+format: percent

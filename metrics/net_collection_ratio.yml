@@ -1,0 +1,8 @@
+unique_name: net_collection_ratio
+object_type: metric_calc
+label: Net Collection Ratio
+description: Payments / (charges less contractual adjustments) in the same period.
+expression: "IIF(IsEmpty([Measures].[charges]) OR ([Measures].[charges] - [Measures].[contractual_adjustments]) = 0, NULL,\
+  \ [Measures].[payments] / ([Measures].[charges] - [Measures].[contractual_adjustments]))"
+folder: Revenue Cycle - Ledger
+format: percent

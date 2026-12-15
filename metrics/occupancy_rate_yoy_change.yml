@@ -1,0 +1,7 @@
+unique_name: occupancy_rate_yoy_change
+object_type: metric_calc
+label: Occupancy Rate YoY Change
+description: Occupancy Rate less its prior-year value (year over year).
+expression: "IIF(IsEmpty([Measures].[occupancy_rate_prior_year]), NULL, [Measures].[occupancy_rate] - [Measures].[occupancy_rate_prior_year])"
+folder: Capacity Planning
+format: percent

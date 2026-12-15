@@ -1,0 +1,8 @@
+unique_name: occupancy_rate_yoy_pct_change
+object_type: metric_calc
+label: "Occupancy Rate YoY % Change"
+description: Relative change of Occupancy Rate against the same period one year earlier.
+expression: "IIF(IsEmpty([Measures].[occupancy_rate_prior_year]) OR [Measures].[occupancy_rate_prior_year] = 0, NULL, ([Measures].[occupancy_rate]\
+  \ - [Measures].[occupancy_rate_prior_year]) / [Measures].[occupancy_rate_prior_year])"
+folder: Capacity Planning
+format: percent

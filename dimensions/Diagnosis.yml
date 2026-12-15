@@ -1,0 +1,38 @@
+unique_name: Diagnosis
+object_type: dimension
+label: Diagnosis
+description: "Diagnosis (ICD-10): the primary diagnosis of an encounter or claim, or a chronic condition on the problem list."
+hierarchies:
+- unique_name: Diagnosis Hierarchy
+  label: Diagnosis Hierarchy
+  levels:
+  - unique_name: Diagnosis Category
+  - unique_name: Diagnosis
+    secondary_attributes:
+    - unique_name: ICD-10 Code
+      label: ICD-10 Code
+      dataset: dim_diagnosis
+      name_column: icd10_code
+      key_columns:
+      - icd10_code
+    - unique_name: Chronic Condition Flag
+      label: Chronic Condition Flag
+      description: 1 for a chronic condition.
+      dataset: dim_diagnosis
+      name_column: chronic_condition_flag
+      key_columns:
+      - chronic_condition_flag
+level_attributes:
+- unique_name: Diagnosis Category
+  label: Diagnosis Category
+  dataset: dim_diagnosis
+  key_columns:
+  - diagnosis_category
+  name_column: diagnosis_category
+- unique_name: Diagnosis
+  label: Diagnosis
+  description: Health condition (ICD-10 description).
+  dataset: dim_diagnosis
+  key_columns:
+  - diagnosis_key
+  name_column: diagnosis_description

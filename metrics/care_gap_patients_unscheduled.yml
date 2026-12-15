@@ -1,0 +1,10 @@
+unique_name: care_gap_patients_unscheduled
+object_type: metric
+label: Patients Due Without Appointment
+description: Distinct patients due with at least one gap that has no appointment booked.
+calculation_method: count distinct
+dataset: fact_care_gap
+column: unscheduled_patient_key
+folder: Population Health - Care Gaps
+unrelated_dimensions_handling: empty
+format: "#,##0"

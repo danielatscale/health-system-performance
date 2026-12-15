@@ -1,0 +1,10 @@
+unique_name: insurance_claims_billed
+object_type: metric
+label: Claims Billed to Insurer
+description: "Claims billed to an insurer: SUM(insurance_claim_flag) on claims. Denominator of the denial rate."
+calculation_method: sum
+dataset: fact_claim
+column: insurance_claim_flag
+folder: Revenue Cycle - Claims
+unrelated_dimensions_handling: empty
+format: "#,##0"

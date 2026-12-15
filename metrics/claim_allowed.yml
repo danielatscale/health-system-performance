@@ -1,0 +1,10 @@
+unique_name: claim_allowed
+object_type: metric
+label: Claim Allowed Amount
+description: Amount allowed by the payer.
+calculation_method: sum
+dataset: fact_claim
+column: allowed_amount
+folder: Revenue Cycle - Claims
+unrelated_dimensions_handling: empty
+format: "$#,##0.00"

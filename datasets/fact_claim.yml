@@ -1,0 +1,59 @@
+unique_name: fact_claim
+object_type: dataset
+label: fact_claim
+connection_id: Connection - HEALTH_SYSTEM_PERFORMANCE
+table: fact_claim
+columns:
+- name: claim_id
+  data_type: long
+- name: encounter_id
+  data_type: long
+- name: patient_key
+  data_type: int
+- name: facility_key
+  data_type: int
+- name: department_key
+  data_type: int
+- name: provider_key
+  data_type: int
+- name: payer_key
+  data_type: int
+- name: diagnosis_key
+  data_type: int
+- name: service_date_key
+  data_type: int
+- name: bill_date_key
+  data_type: int
+- name: first_payment_date_key
+  data_type: int
+- name: claim_status
+  data_type: string
+- name: insurance_claim_flag
+  data_type: int
+- name: denied_flag
+  data_type: int
+- name: charge_amount
+  data_type: decimal
+- name: billed_amount
+  data_type: decimal
+- name: allowed_amount
+  data_type: decimal
+- name: contractual_adjustment_amount
+  data_type: decimal
+- name: insurance_paid_amount
+  data_type: decimal
+- name: patient_paid_amount
+  data_type: decimal
+- name: writeoff_amount
+  data_type: decimal
+- name: outstanding_balance_amount
+  data_type: decimal
+- name: days_service_to_bill
+  data_type: int
+- name: days_bill_to_first_payment
+  data_type: int
+- name: days_service_to_first_payment
+  data_type: int
+- name: claim_count
+  data_type: int
+  sql: '1'

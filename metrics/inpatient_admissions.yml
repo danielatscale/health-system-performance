@@ -1,0 +1,10 @@
+unique_name: inpatient_admissions
+object_type: metric
+label: Inpatient Admissions
+description: Encounters of class Inpatient (inpatient stays), by admit date when the Admit Date dimension is used.
+calculation_method: sum
+dataset: fact_encounter
+column: inpatient_admission_flag
+folder: Clinical Quality
+unrelated_dimensions_handling: empty
+format: "#,##0"

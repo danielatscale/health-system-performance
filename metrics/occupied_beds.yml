@@ -1,0 +1,14 @@
+unique_name: occupied_beds
+object_type: metric
+label: Occupied Beds
+description: "Occupied beds (midnight census) as a count: semi-additive. Added over facility and unit, last value over time."
+calculation_method: sum
+dataset: fact_bed_census_daily
+column: occupied_beds
+folder: Capacity Planning
+unrelated_dimensions_handling: empty
+format: "#,##0"
+semi_additive:
+  position: last
+  relationships:
+  - fact_bed_census_daily_date

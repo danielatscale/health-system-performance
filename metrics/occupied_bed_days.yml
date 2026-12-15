@@ -1,0 +1,10 @@
+unique_name: occupied_bed_days
+object_type: metric
+label: Occupied Bed Days
+description: Occupied bed days (midnight census summed over days; additive form). Numerator of the occupancy rate.
+calculation_method: sum
+dataset: fact_bed_census_daily
+column: occupied_beds
+folder: Capacity Planning
+unrelated_dimensions_handling: empty
+format: "#,##0"

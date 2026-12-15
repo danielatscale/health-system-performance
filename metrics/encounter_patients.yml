@@ -1,0 +1,10 @@
+unique_name: encounter_patients
+object_type: metric
+label: Encounter Patients
+description: Distinct patients with an encounter.
+calculation_method: count distinct
+dataset: fact_encounter
+column: patient_key
+folder: Clinical Quality
+unrelated_dimensions_handling: empty
+format: "#,##0"

@@ -1,0 +1,39 @@
+unique_name: fact_appointment
+object_type: dataset
+label: fact_appointment
+connection_id: Connection - HEALTH_SYSTEM_PERFORMANCE
+table: fact_appointment
+columns:
+- name: appointment_id
+  data_type: long
+- name: patient_key
+  data_type: int
+- name: provider_key
+  data_type: int
+- name: department_key
+  data_type: int
+- name: facility_key
+  data_type: int
+- name: scheduled_date_key
+  data_type: int
+- name: booked_date_key
+  data_type: int
+- name: cancelled_date_key
+  data_type: int
+- name: appointment_status
+  data_type: string
+- name: cancellation_reason
+  data_type: string
+- name: visit_type
+  data_type: string
+- name: lead_time_days
+  data_type: int
+- name: cancelled_flag
+  data_type: int
+- name: no_show_flag
+  data_type: int
+- name: completed_flag
+  data_type: int
+- name: appointment_count
+  data_type: int
+  sql: '1'

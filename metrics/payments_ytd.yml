@@ -1,0 +1,7 @@
+unique_name: payments_ytd
+object_type: metric_calc
+label: Payments YTD
+description: Payments year to date (calendar year = fiscal year).
+expression: "Aggregate(PeriodsToDate([Date].[Calendar].[Year], [Date].[Calendar].CurrentMember), [Measures].[payments])"
+folder: Revenue Cycle - Ledger
+format: "$#,##0.00"

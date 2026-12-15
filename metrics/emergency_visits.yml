@@ -1,0 +1,10 @@
+unique_name: emergency_visits
+object_type: metric
+label: Emergency Room Visits
+description: Encounters of class Emergency (emergency room visits).
+calculation_method: sum
+dataset: fact_encounter
+column: emergency_visit_flag
+folder: Clinical Quality
+unrelated_dimensions_handling: empty
+format: "#,##0"

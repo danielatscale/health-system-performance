@@ -1,0 +1,8 @@
+unique_name: payments_yoy_pct_change
+object_type: metric_calc
+label: "Payments YoY % Change"
+description: Relative change of Payments against the same period one year earlier.
+expression: "IIF(IsEmpty([Measures].[payments_prior_year]) OR [Measures].[payments_prior_year] = 0, NULL, ([Measures].[payments]\
+  \ - [Measures].[payments_prior_year]) / [Measures].[payments_prior_year])"
+folder: Revenue Cycle - Ledger
+format: percent

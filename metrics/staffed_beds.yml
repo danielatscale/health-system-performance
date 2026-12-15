@@ -1,0 +1,15 @@
+unique_name: staffed_beds
+object_type: metric
+label: Staffed Beds
+description: "Staffed beds as a count: semi-additive. Added over facility and unit, last value over time, never summed over\
+  \ days."
+calculation_method: sum
+dataset: fact_bed_census_daily
+column: staffed_beds
+folder: Capacity Planning
+unrelated_dimensions_handling: empty
+format: "#,##0"
+semi_additive:
+  position: last
+  relationships:
+  - fact_bed_census_daily_date

@@ -1,0 +1,7 @@
+unique_name: ending_ar_balance_prior_year
+object_type: metric_calc
+label: Outstanding Balance (Ending AR) Prior Year
+description: Outstanding Balance (Ending AR) in the same period one year earlier (Date Calendar hierarchy).
+expression: "([Measures].[ending_ar_balance], ParallelPeriod([Date].[Calendar].[Year], 1, [Date].[Calendar].CurrentMember))"
+folder: Revenue Cycle - Accounts Receivable
+format: "$#,##0.00"

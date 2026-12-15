@@ -1,0 +1,22 @@
+unique_name: dim_provider
+object_type: dataset
+label: dim_provider
+connection_id: Connection - HEALTH_SYSTEM_PERFORMANCE
+table: dim_provider
+columns:
+  - name: provider_key
+    data_type: int
+  - name: npi
+    data_type: long
+  - name: provider_name
+    data_type: string
+  - name: provider_type
+    data_type: string
+  - name: specialty
+    data_type: string
+  - name: primary_facility_name
+    data_type: string
+  - name: primary_department_name
+    data_type: string
+  - name: hire_date
+    data_type: date

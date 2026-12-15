@@ -1,0 +1,14 @@
+unique_name: dim_department
+object_type: dataset
+label: dim_department
+connection_id: Connection - HEALTH_SYSTEM_PERFORMANCE
+table: dim_department
+columns:
+  - name: department_key
+    data_type: int
+  - name: department_name
+    data_type: string
+  - name: department_type
+    data_type: string
+  - name: service_line
+    data_type: string

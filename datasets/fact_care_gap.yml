@@ -1,0 +1,37 @@
+unique_name: fact_care_gap
+object_type: dataset
+label: fact_care_gap
+connection_id: Connection - HEALTH_SYSTEM_PERFORMANCE
+table: fact_care_gap
+columns:
+- name: care_gap_id
+  data_type: long
+- name: patient_key
+  data_type: int
+- name: measure_key
+  data_type: int
+- name: pcp_provider_key
+  data_type: int
+- name: facility_key
+  data_type: int
+- name: due_date_key
+  data_type: int
+- name: last_completed_date_key
+  data_type: int
+- name: gap_status
+  data_type: string
+- name: appointment_scheduled_flag
+  data_type: int
+- name: days_until_due
+  data_type: int
+- name: care_gap_count
+  data_type: int
+- name: unscheduled_gap_flag
+  data_type: int
+  sql: 1 - appointment_scheduled_flag
+- name: unscheduled_patient_key
+  data_type: int
+  sql: CASE WHEN appointment_scheduled_flag = 0 THEN patient_key ELSE NULL END
+- name: appointment_scheduled
+  data_type: string
+  sql: "CASE WHEN appointment_scheduled_flag = 1 THEN 'Scheduled' ELSE 'Not Scheduled' END"

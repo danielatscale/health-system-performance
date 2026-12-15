@@ -1,0 +1,8 @@
+unique_name: charges_yoy_pct_change
+object_type: metric_calc
+label: "Charges YoY % Change"
+description: Relative change of Charges against the same period one year earlier.
+expression: "IIF(IsEmpty([Measures].[charges_prior_year]) OR [Measures].[charges_prior_year] = 0, NULL, ([Measures].[charges]\
+  \ - [Measures].[charges_prior_year]) / [Measures].[charges_prior_year])"
+folder: Revenue Cycle - Ledger
+format: percent

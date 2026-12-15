@@ -1,0 +1,8 @@
+unique_name: completion_rate
+object_type: metric_calc
+label: Appointment Completion Rate
+description: Completed appointments / all appointments, by scheduled date.
+expression: "IIF(IsEmpty([Measures].[appointments]) OR [Measures].[appointments] = 0, NULL, [Measures].[completed_appointments]\
+  \ / [Measures].[appointments])"
+folder: Capacity Planning
+format: percent

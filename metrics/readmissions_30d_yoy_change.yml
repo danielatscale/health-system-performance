@@ -1,0 +1,7 @@
+unique_name: readmissions_30d_yoy_change
+object_type: metric_calc
+label: 30-Day Readmissions YoY Change
+description: 30-Day Readmissions less its prior-year value (year over year).
+expression: "IIF(IsEmpty([Measures].[readmissions_30d_prior_year]), NULL, [Measures].[readmissions_30d] - [Measures].[readmissions_30d_prior_year])"
+folder: Clinical Quality
+format: "#,##0"

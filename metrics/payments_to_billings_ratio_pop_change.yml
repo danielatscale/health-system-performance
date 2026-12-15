@@ -1,0 +1,8 @@
+unique_name: payments_to_billings_ratio_pop_change
+object_type: metric_calc
+label: Payments to Billings Ratio PoP Change
+description: Payments to Billings Ratio less its prior-period value (month over month at month level).
+expression: "IIF(IsEmpty([Measures].[payments_to_billings_ratio_prior_period]), NULL, [Measures].[payments_to_billings_ratio]\
+  \ - [Measures].[payments_to_billings_ratio_prior_period])"
+folder: Revenue Cycle - Ledger
+format: "#,##0.000"

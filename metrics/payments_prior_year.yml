@@ -1,0 +1,7 @@
+unique_name: payments_prior_year
+object_type: metric_calc
+label: Payments Prior Year
+description: Payments in the same period one year earlier (Date Calendar hierarchy).
+expression: "([Measures].[payments], ParallelPeriod([Date].[Calendar].[Year], 1, [Date].[Calendar].CurrentMember))"
+folder: Revenue Cycle - Ledger
+format: "$#,##0.00"

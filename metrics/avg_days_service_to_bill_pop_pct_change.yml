@@ -1,0 +1,8 @@
+unique_name: avg_days_service_to_bill_pop_pct_change
+object_type: metric_calc
+label: "Average Days Service to Bill PoP % Change"
+description: Relative change of Average Days Service to Bill against the prior period.
+expression: "IIF(IsEmpty([Measures].[avg_days_service_to_bill_prior_period]) OR [Measures].[avg_days_service_to_bill_prior_period]\
+  \ = 0, NULL, ([Measures].[avg_days_service_to_bill] - [Measures].[avg_days_service_to_bill_prior_period]) / [Measures].[avg_days_service_to_bill_prior_period])"
+folder: Revenue Cycle - Claims
+format: percent

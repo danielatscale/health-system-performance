@@ -1,0 +1,8 @@
+unique_name: occupancy_rate_pop_pct_change
+object_type: metric_calc
+label: "Occupancy Rate PoP % Change"
+description: Relative change of Occupancy Rate against the prior period.
+expression: "IIF(IsEmpty([Measures].[occupancy_rate_prior_period]) OR [Measures].[occupancy_rate_prior_period] = 0, NULL,\
+  \ ([Measures].[occupancy_rate] - [Measures].[occupancy_rate_prior_period]) / [Measures].[occupancy_rate_prior_period])"
+folder: Capacity Planning
+format: percent

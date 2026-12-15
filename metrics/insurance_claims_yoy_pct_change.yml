@@ -1,0 +1,8 @@
+unique_name: insurance_claims_yoy_pct_change
+object_type: metric_calc
+label: "Insurance Claims YoY % Change"
+description: Relative change of Insurance Claims against the same period one year earlier.
+expression: "IIF(IsEmpty([Measures].[insurance_claims_prior_year]) OR [Measures].[insurance_claims_prior_year] = 0, NULL,\
+  \ ([Measures].[insurance_claims] - [Measures].[insurance_claims_prior_year]) / [Measures].[insurance_claims_prior_year])"
+folder: Revenue Cycle - Ledger
+format: percent

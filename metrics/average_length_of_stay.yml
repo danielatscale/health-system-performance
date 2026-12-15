@@ -1,0 +1,10 @@
+unique_name: average_length_of_stay
+object_type: metric
+label: Average Length of Stay
+description: Average length of stay in days of discharged inpatient stays. An average, never summed.
+calculation_method: average
+dataset: fact_encounter
+column: inpatient_los_days
+folder: Clinical Quality
+unrelated_dimensions_handling: empty
+format: "#,##0.0"

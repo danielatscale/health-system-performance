@@ -1,0 +1,24 @@
+tables:
+- name: fact_bed_census_daily
+  schema: HEALTH_SYSTEM_PERFORMANCE
+  row_count: 25896
+  declared_primary_key: [census_date_key, facility_key, department_key]
+  columns:
+  - name: census_date_key
+    type: INTEGER
+    distinct_count: 1079
+  - name: facility_key
+    type: INTEGER
+    distinct_count: 5
+  - name: department_key
+    type: INTEGER
+  - name: staffed_beds
+    type: INTEGER
+  - name: occupied_beds
+    type: INTEGER
+  - name: available_beds
+    type: INTEGER
+  - name: admissions_count
+    type: INTEGER
+  - name: discharges_count
+    type: INTEGER

@@ -1,0 +1,20 @@
+unique_name: dim_facility
+object_type: dataset
+label: dim_facility
+connection_id: Connection - HEALTH_SYSTEM_PERFORMANCE
+table: dim_facility
+columns:
+  - name: facility_key
+    data_type: int
+  - name: facility_name
+    data_type: string
+  - name: region
+    data_type: string
+  - name: city
+    data_type: string
+  - name: facility_type
+    data_type: string
+  - name: staffed_beds
+    data_type: int
+  - name: licensed_beds
+    data_type: int

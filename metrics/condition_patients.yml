@@ -1,0 +1,10 @@
+unique_name: condition_patients
+object_type: metric
+label: Patients With Condition
+description: Distinct patients on the problem list. Filter by Diagnosis, Patient age and Smoker Group for a population.
+calculation_method: count distinct
+dataset: fact_patient_condition
+column: patient_key
+folder: Population Health - Conditions
+unrelated_dimensions_handling: empty
+format: "#,##0"

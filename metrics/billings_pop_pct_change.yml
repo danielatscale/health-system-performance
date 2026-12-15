@@ -1,0 +1,8 @@
+unique_name: billings_pop_pct_change
+object_type: metric_calc
+label: "Billings PoP % Change"
+description: Relative change of Billings against the prior period.
+expression: "IIF(IsEmpty([Measures].[billings_prior_period]) OR [Measures].[billings_prior_period] = 0, NULL, ([Measures].[billings]\
+  \ - [Measures].[billings_prior_period]) / [Measures].[billings_prior_period])"
+folder: Revenue Cycle - Ledger
+format: percent

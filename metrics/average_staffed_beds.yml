@@ -1,0 +1,8 @@
+unique_name: average_staffed_beds
+object_type: metric_calc
+label: Average Staffed Beds
+description: "Average staffed beds per day: staffed bed days / census days."
+expression: "IIF(IsEmpty([Measures].[census_days]) OR [Measures].[census_days] = 0, NULL, [Measures].[staffed_bed_days] /\
+  \ [Measures].[census_days])"
+folder: Capacity Planning
+format: "#,##0.0"

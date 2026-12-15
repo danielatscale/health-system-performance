@@ -1,0 +1,8 @@
+unique_name: no_show_rate
+object_type: metric_calc
+label: No-Show Rate
+description: No-show appointments / all appointments, by scheduled date.
+expression: "IIF(IsEmpty([Measures].[appointments]) OR [Measures].[appointments] = 0, NULL, [Measures].[no_show_appointments]\
+  \ / [Measures].[appointments])"
+folder: Capacity Planning
+format: percent
